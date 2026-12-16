@@ -9,11 +9,11 @@
   "publishDate": "2026-12-21T00:00:00+01:00",
   "accent": "#C9845E",
   "tagline": "Five musicians, two couples breaking up and a marriage coming apart, shut themselves in a Sausalito studio in 1976 and write songs about each other. Then they stand side by side and sing those songs together, in harmony.",
-  "cover": "/images/Rumours_Fleetwood_Mac.jpg",
+  "cover": "/images/FMacRumours.png",
   "introAudio": "",
   "introLength": "",
   "spotifyAlbumId": "https://open.spotify.com/album/1bt6q2SruMsBtcerNVtpZB",
-  "youtubePlaylistId": "",
+  "youtubePlaylistId": "https://youtube.com/playlist?list=OLAK5uy_nVaA0orpORfdRjNAGyfMZhGkvrYkkgMHI&si=bSxPY1W59Vwfow5B",
   "youtubeVideoId": "",
   "appleMusicUrl": "https://music.apple.com/us/album/rumours/594061854",
   "amazonMusicEmbed": "",
@@ -316,7 +316,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "Rumours Custom Card",
+      "image": "/images/rumours-card-en.png"
+    },
+    {
+      "label": "Dreams Custom Card",
+      "image": "/images/rumours-dreams-card-en.png"
+    }
+  ],
   "shopIntro": "Picked for this album.",
   "shop": [
     {

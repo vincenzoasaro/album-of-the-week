@@ -1,0 +1,446 @@
+{
+  "slug": "blood-on-the-tracks",
+  "title": "Blood on the Tracks",
+  "artist": "Bob Dylan",
+  "year": 1975,
+  "label": "Columbia",
+  "genre": "Folk rock",
+  "length": "51:46",
+  "publishDate": "2026-12-21T00:00:00+01:00",
+  "accent": "#B0553A",
+  "tagline": "A 33-year-old songwriter whose marriage is coming apart fills small notebooks on a Minnesota farm with songs that jump back and forth in time. He records them almost alone in New York, then, a few weeks before release, remakes half the album in Minneapolis with local players his brother found.",
+  "cover": "/images/Blood_on_the_Tracks_Bob_Dylan.jpg",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "https://music.apple.com/us/album/blood-on-the-tracks/158320766",
+  "amazonMusicEmbed": "",
+  "sessionsHeadline": "Cut in New York.\nRemade in Minnesota.",
+  "sessionsText": "In spring 1974 Dylan spent weeks in a painting class above Carnegie Hall with Norman Raeben, who taught him to see past, present and future on the same canvas. That summer, separated from his wife Sara, he wrote seventeen songs on his farm along the Crow River. In September he cut them at A&R Studios in New York with engineer Phil Ramone, dropping a full band after one day and keeping only bassist Tony Brown. Test pressings were already made when, at Christmas, his brother David heard the album, found it too bare and sent him into Sound 80 in Minneapolis with local musicians to redo five songs.",
+  "sessions": [
+    {
+      "date": "Summer",
+      "label": "1974 · Farm on the Crow River, Minnesota",
+      "tracks": "Seventeen songs written in small spiral notebooks, one of them the famous red notebook"
+    },
+    {
+      "date": "16 Sep",
+      "label": "1974 · A&R Studios, New York",
+      "tracks": "Meet Me in the Morning with Eric Weissberg's band Deliverance, the only full-band take that made the album; solo first passes at most of the songs"
+    },
+    {
+      "date": "17 Sep",
+      "label": "1974 · A&R Studios, New York",
+      "tracks": "You're Gonna Make Me Lonesome When You Go · Shelter from the Storm, Dylan with Tony Brown on bass"
+    },
+    {
+      "date": "19 Sep",
+      "label": "1974 · A&R Studios, New York",
+      "tracks": "Simple Twist of Fate · Buckets of Rain; a test pressing is ready within the week"
+    },
+    {
+      "date": "27 Dec",
+      "label": "1974 · Sound 80, Minneapolis",
+      "tracks": "You're a Big Girl Now · Idiot Wind, remade with the Minneapolis band"
+    },
+    {
+      "date": "30 Dec",
+      "label": "1974 · Sound 80, Minneapolis",
+      "tracks": "Tangled Up in Blue · Lily, Rosemary and the Jack of Hearts · If You See Her, Say Hello"
+    }
+  ],
+  "lineupHeadline": "Two cities.\nTwo bands.",
+  "musicians": [
+    {
+      "name": "Bob Dylan",
+      "instrument": "Vocals, guitar, harmonica, organ",
+      "plays": "Every song, in the open-D tuning he wrote them in"
+    },
+    {
+      "name": "Tony Brown",
+      "instrument": "Bass",
+      "plays": "The New York tracks, often the only other musician in the room"
+    },
+    {
+      "name": "Eric Weissberg",
+      "instrument": "Guitar",
+      "plays": "Meet Me in the Morning, with his band Deliverance"
+    },
+    {
+      "name": "Buddy Cage",
+      "instrument": "Pedal steel",
+      "plays": "Meet Me in the Morning"
+    },
+    {
+      "name": "Kevin Odegard",
+      "instrument": "Guitar",
+      "plays": "Tangled Up in Blue; he was working as a railroad brakeman at the time"
+    },
+    {
+      "name": "Chris Weber",
+      "instrument": "Guitar, 12-string",
+      "plays": "Most of the Minneapolis remakes; twelve-string on If You See Her, Say Hello"
+    },
+    {
+      "name": "Gregg Inhofer",
+      "instrument": "Piano, organ",
+      "plays": "The Minneapolis remakes, including the organ on Idiot Wind"
+    },
+    {
+      "name": "Billy Peterson",
+      "instrument": "Bass",
+      "plays": "Tangled Up in Blue · Idiot Wind · Lily, Rosemary and the Jack of Hearts"
+    },
+    {
+      "name": "Bill Berg",
+      "instrument": "Drums",
+      "plays": "All five Minneapolis remakes"
+    },
+    {
+      "name": "Peter Ostroushko",
+      "instrument": "Mandolin",
+      "plays": "If You See Her, Say Hello"
+    },
+    {
+      "name": "Phil Ramone",
+      "instrument": "Engineer, producer",
+      "plays": "Ran the New York sessions, uncredited on the original sleeve"
+    },
+    {
+      "name": "David Zimmerman",
+      "instrument": "Organiser",
+      "plays": "Dylan's brother: heard the test pressing and put the Minneapolis band together"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "Tangled Up in Blue",
+      "time": "5:42",
+      "recorded": "30 Dec 1974 · Minneapolis",
+      "note": "One love story told out of order, across cities, jobs and years, with the 'I' and the 'she' changing place. Cut first in New York, it was remade in Minneapolis a step higher, which makes it brighter and more urgent. Dylan has kept rewriting the words on stage ever since.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Simple Twist of Fate",
+      "time": "4:19",
+      "recorded": "19 Sep 1974 · New York",
+      "note": "The most straightforward story on the record: a brief night together, she leaves, he goes looking. Listen for the last verse, where the narrator suddenly switches from 'he' to 'I'. Just Dylan and Tony Brown, third take.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "You're a Big Girl Now",
+      "time": "4:36",
+      "recorded": "27 Dec 1974 · Minneapolis",
+      "note": "A man admitting how much the separation hurts, with his voice climbing into a high, cracked cry. The quieter New York version came out ten years later on Biograph.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Idiot Wind",
+      "time": "7:48",
+      "recorded": "27 Dec 1974 · Minneapolis",
+      "note": "The angry heart of the album, almost eight minutes of accusation that turns, in the very last line, to blame on both sides. The New York take was hushed, with organ added later; the Minneapolis remake is loud and full of organ. Hootie & the Blowfish later borrowed some lines, and Dylan got a writing credit.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "You're Gonna Make Me Lonesome When You Go",
+      "time": "2:55",
+      "recorded": "17 Sep 1974 · New York",
+      "note": "The lightest moment, a love song that already knows it will end, with playful rhymes and a nod to the poets Verlaine and Rimbaud. The band tried it as country the day before; the keeper came on the third try with just bass.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Meet Me in the Morning",
+      "time": "4:22",
+      "recorded": "16 Sep 1974 · New York",
+      "note": "A straight blues and the only track with a full band from the first day. Buddy Cage's pedal steel was added later. Mick Jagger dropped by and tried a slide guitar part that didn't make it.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Lily, Rosemary and the Jack of Hearts",
+      "time": "8:51",
+      "recorded": "30 Dec 1974 · Minneapolis",
+      "note": "The longest track, fifteen verses with no chorus: a Western told like a film, set in a cabaret, with a bank robbery, a jealous rich man, a judge and a hanging. A sixteenth verse on the test pressing was dropped.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "If You See Her, Say Hello",
+      "time": "4:49",
+      "recorded": "30 Dec 1974 · Minneapolis",
+      "note": "A message to an ex sent through a friend, more tender than bitter. Listen for the twelve-string and the mandolin weaving around the vocal. It was the B-side of Tangled Up in Blue.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Shelter from the Storm",
+      "time": "5:02",
+      "recorded": "17 Sep 1974 · New York",
+      "note": "Ten verses of a man looking back on the woman who took him in, full of biblical images. Dylan and Tony Brown recorded every take in one day; another one, with piano, turned up in 1996 on the Jerry Maguire soundtrack.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Buckets of Rain",
+      "time": "3:22",
+      "recorded": "19 Sep 1974 · New York",
+      "note": "A gentle, finger-picked closer about accepting life and love as they are. It took a dozen attempts; the tenth was the one.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Meanwhile…",
+  "world": [
+    {
+      "when": "30 April",
+      "what": "North Vietnamese troops enter Saigon, and the Vietnam War ends."
+    },
+    {
+      "when": "17 July",
+      "what": "An American Apollo and a Soviet Soyuz dock in orbit, and the two crews shake hands in space."
+    },
+    {
+      "when": "2 November",
+      "what": "Pier Paolo Pasolini is killed on the beach at Ostia, near Rome."
+    },
+    {
+      "when": "20 November",
+      "what": "Francisco Franco dies, opening Spain's road back to democracy."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "Born to Run",
+      "artist": "Bruce Springsteen"
+    },
+    {
+      "title": "Horses",
+      "artist": "Patti Smith"
+    },
+    {
+      "title": "Wish You Were Here",
+      "artist": "Pink Floyd"
+    },
+    {
+      "title": "The Basement Tapes",
+      "artist": "Bob Dylan and the Band"
+    }
+  ],
+  "release": [
+    {
+      "label": "Released",
+      "value": "20 January 1975"
+    },
+    {
+      "label": "Label",
+      "value": "Columbia"
+    },
+    {
+      "label": "Catalogue",
+      "value": "PC 33235"
+    },
+    {
+      "label": "Producer",
+      "value": "Bob Dylan (Phil Ramone in New York and David Zimmerman in Minneapolis, both uncredited)"
+    },
+    {
+      "label": "Studios",
+      "value": "A&R Recording, New York · Sound 80, Minneapolis"
+    },
+    {
+      "label": "Singles",
+      "value": "Tangled Up in Blue / If You See Her, Say Hello (1975)"
+    },
+    {
+      "label": "Chart peak",
+      "value": "US 1 · UK 4"
+    }
+  ],
+  "trivia": [
+    "Dylan's first album back on Columbia after two records for Asylum, and one of the best-selling studio albums of his career.",
+    "Before recording, Dylan played the songs privately to friends. Stephen Stills told Graham Nash afterwards that Dylan was a fine songwriter but no musician.",
+    "Pete Hamill's liner notes were dropped from later pressings, then put back after they won a Grammy.",
+    "Dylan has said the songs came from Chekhov's short stories, not his own life. His son Jakob has said they sound like his parents talking.",
+    "In 2018 the whole New York and Minneapolis sessions came out as More Blood, More Tracks, volume 14 of the Bootleg Series."
+  ],
+  "quiz": [
+    {
+      "question": "Where did Dylan re-record five of the songs in December 1974?",
+      "options": [
+        "Nashville",
+        "Minneapolis",
+        "Woodstock",
+        "Los Angeles"
+      ],
+      "answer": 2,
+      "explanation": "At Sound 80 in Minneapolis, with local musicians."
+    },
+    {
+      "question": "Who heard the test pressing and convinced Dylan to redo part of it?",
+      "options": [
+        "Phil Ramone",
+        "Joan Baez",
+        "The head of Columbia",
+        "His brother David"
+      ],
+      "answer": 4,
+      "explanation": "David Zimmerman thought the New York version was too bare, and found him a band."
+    },
+    {
+      "question": "Which teacher changed the way Dylan handled time in these songs?",
+      "options": [
+        "Andy Warhol",
+        "Allen Ginsberg",
+        "The painter Norman Raeben",
+        "The poet Robert Lowell"
+      ],
+      "answer": 3,
+      "explanation": "Dylan took Raeben's painting classes in New York in spring 1974."
+    },
+    {
+      "question": "Which two poets are named in You're Gonna Make Me Lonesome When You Go?",
+      "options": [
+        "Verlaine and Rimbaud",
+        "Byron and Shelley",
+        "Keats and Yeats",
+        "Ginsberg and Kerouac"
+      ],
+      "answer": 1,
+      "explanation": "The two French poets, whose own love affair ended badly."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Picked for this album.",
+  "shop": [
+    {
+      "title": "Own the record",
+      "subtitle": "The album itself, in the format you play.",
+      "items": [
+        {
+          "kind": "Vinyl LP",
+          "name": "Blood on the Tracks (Columbia/Legacy LP)",
+          "note": "The standard pressing, with a digital download.",
+          "price": "",
+          "retailer": "",
+          "url": "https://www.amazon.com/s?k=Bob+Dylan+Blood+on+the+Tracks+vinyl&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinyl LP",
+          "name": "Blood on the Tracks (Mobile Fidelity, 180g)",
+          "note": "The audiophile pressing, for a closer listen.",
+          "price": "",
+          "retailer": "",
+          "url": "https://www.amazon.com/s?k=Bob+Dylan+Blood+on+the+Tracks+Mobile+Fidelity+vinyl&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "CD",
+          "name": "Blood on the Tracks (Remastered)",
+          "note": "The album on CD.",
+          "price": "",
+          "retailer": "",
+          "url": "https://www.amazon.com/s?k=Bob+Dylan+Blood+on+the+Tracks+CD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "2LP / CD",
+          "name": "More Blood, More Tracks: The Bootleg Series Vol. 14",
+          "note": "A different take of every song from the New York sessions, plus the outtake Up to Me.",
+          "price": "",
+          "retailer": "",
+          "url": "https://www.amazon.com/s?k=More+Blood+More+Tracks+Bootleg+Series+Vol+14&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "6CD box",
+          "name": "More Blood, More Tracks (Deluxe Edition)",
+          "note": "Every surviving recording from New York and Minneapolis, with the red notebook reproduced.",
+          "price": "",
+          "retailer": "",
+          "url": "https://www.amazon.com/s?k=More+Blood+More+Tracks+Deluxe+Edition+6+CD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Go deeper",
+      "subtitle": "For after the last track.",
+      "items": [
+        {
+          "kind": "Book",
+          "name": "A Simple Twist of Fate: Bob Dylan and the Making of Blood on the Tracks",
+          "note": "Andy Gill and Kevin Odegard, who played guitar on Tangled Up in Blue.",
+          "price": "",
+          "retailer": "",
+          "url": "https://www.amazon.com/dp/0306814137?tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Chronicles: Volume One",
+          "note": "Dylan's own memoir, in his own voice.",
+          "price": "",
+          "retailer": "",
+          "url": "https://www.amazon.com/s?k=Bob+Dylan+Chronicles+Volume+One&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Bob Dylan in America",
+          "note": "Sean Wilentz on Dylan's place in American culture, including the red notebook summer.",
+          "price": "",
+          "retailer": "",
+          "url": "https://www.amazon.com/s?k=Sean+Wilentz+Bob+Dylan+in+America&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Mixing Up the Medicine",
+          "note": "A big illustrated tour of the Bob Dylan Archive in Tulsa.",
+          "price": "",
+          "retailer": "",
+          "url": "https://www.amazon.com/s?k=Mixing+Up+the+Medicine+Bob+Dylan&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "slug": "rumours",
+  "title": "Rumours",
+  "artist": "Fleetwood Mac",
+  "year": 1977,
+  "label": "Warner Bros.",
+  "genre": "Soft rock",
+  "length": "39:03",
+  "publishDate": "2026-12-21T00:00:00+01:00",
+  "accent": "#C9845E",
+  "tagline": "Five musicians, two couples breaking up and a marriage coming apart, shut themselves in a Sausalito studio in 1976 and write songs about each other. Then they stand side by side and sing those songs together, in harmony.",
+  "cover": "/images/Rumours_Fleetwood_Mac.jpg",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "https://open.spotify.com/album/1bt6q2SruMsBtcerNVtpZB",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "https://music.apple.com/us/album/rumours/594061854",
+  "amazonMusicEmbed": "",
+  "sessionsHeadline": "Two couples split.\nThe tape kept rolling.",
+  "sessionsText": "By early 1976 John and Christine McVie had separated after eight years of marriage, Lindsey Buckingham and Stevie Nicks were ending their relationship, and Mick Fleetwood's marriage was collapsing. The band booked the Record Plant in Sausalito anyway, with young engineers Ken Caillat and Richard Dashut, and spent most of a year recording, touring and overdubbing between California and Florida. The tapes were played so often they began to wear out, and the release slipped into 1977.",
+  "sessions": [
+    {
+      "date": "Feb–Apr",
+      "label": "1976 · Record Plant, Sausalito",
+      "tracks": "Nine weeks of basic tracks, cut in a windowless room. Stevie writes Dreams in an afternoon in a small side room built for Sly Stone"
+    },
+    {
+      "date": "Spring",
+      "label": "1976 · Wally Heider, Hollywood · Zellerbach Auditorium, Berkeley",
+      "tracks": "Overdubs in Los Angeles. Christine records Songbird alone at a piano in an empty concert hall, overnight"
+    },
+    {
+      "date": "Summer",
+      "label": "1976 · Criteria, Miami, and on tour",
+      "tracks": "Work squeezed between tour dates, with vocals and guitar parts added in Florida"
+    },
+    {
+      "date": "Aug–Dec",
+      "label": "1976 · Sound City, Davlen, Producer's Workshop (Los Angeles)",
+      "tracks": "Worn tapes repaired against the safety copies, the last vocals finished and the album mixed. Silver Springs is cut for time"
+    }
+  ],
+  "lineupHeadline": "Five people.\nNo one leaves.",
+  "musicians": [
+    {
+      "name": "Mick Fleetwood",
+      "instrument": "Drums, percussion",
+      "plays": "Brushes on Never Going Back Again; electric harpsichord on Gold Dust Woman"
+    },
+    {
+      "name": "John McVie",
+      "instrument": "Bass",
+      "plays": "The bass line that turns The Chain around in its last third"
+    },
+    {
+      "name": "Christine McVie",
+      "instrument": "Keyboards, synthesizer, vocals",
+      "plays": "Wrote and sings Songbird, You Make Loving Fun and Oh Daddy; shares the lead on Don't Stop"
+    },
+    {
+      "name": "Lindsey Buckingham",
+      "instrument": "Guitars, vocals, arrangements",
+      "plays": "Lead on Second Hand News, Never Going Back Again and Go Your Own Way"
+    },
+    {
+      "name": "Stevie Nicks",
+      "instrument": "Vocals",
+      "plays": "Wrote and sings Dreams, I Don't Want to Know and Gold Dust Woman"
+    },
+    {
+      "name": "Ken Caillat",
+      "instrument": "Co-producer, engineer",
+      "plays": "Behind the desk for the whole album; insisted Songbird be recorded in a concert hall"
+    },
+    {
+      "name": "Richard Dashut",
+      "instrument": "Co-producer, engineer",
+      "plays": "Worked closely with Lindsey on the arrangements"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "Second Hand News",
+      "time": "2:43",
+      "recorded": "1976",
+      "note": "Lindsey's breakup song, played as if nothing were wrong. It began as an acoustic demo called Strummer, then took its groove from the Bee Gees' Jive Talkin'. Some of the percussion is Lindsey hitting a chair.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Dreams",
+      "time": "4:14",
+      "recorded": "1976 · Record Plant, Sausalito",
+      "note": "Stevie's answer to Lindsey: calm on top, firm underneath. Thunder only happens when it's raining. It became the band's only US number one, and the album rarely sounds this spacious.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Never Going Back Again",
+      "time": "2:02",
+      "recorded": "1976",
+      "note": "Two minutes of fast fingerpicked guitar. It started life as an instrumental called Brushes, after Mick's brushed snare, and Lindsey later added words about getting over someone.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Don't Stop",
+      "time": "3:11",
+      "recorded": "1976",
+      "note": "Christine's message to John, the husband she had just left: stop looking back. She sings it with Lindsey, and the bright, jangly keyboard is a piano with tacks pushed into its hammers.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Go Your Own Way",
+      "time": "3:38",
+      "recorded": "1976",
+      "note": "Lindsey's angriest song, aimed straight at Stevie, who then had to sing harmony on it. She asked him to drop one line about her. He refused, and it was the first single.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Songbird",
+      "time": "3:20",
+      "recorded": "1976 · Zellerbach Auditorium, Berkeley",
+      "note": "Christine alone at a grand piano in an empty concert hall at Berkeley, recorded through the night because Ken Caillat wanted the sound of the room. She said the song came to her almost complete, late one night.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "The Chain",
+      "time": "4:28",
+      "recorded": "1976",
+      "note": "The only song credited to all five members, pieced together from a Christine demo, a Stevie song and a lot of tape editing. Listen for the moment the music stops and John's bass starts the final section.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "You Make Loving Fun",
+      "time": "3:31",
+      "recorded": "1976",
+      "note": "A happy love song about a new man, the band's lighting director. Christine told John, her ex-husband, that it was about her dog.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "I Don't Want to Know",
+      "time": "3:11",
+      "recorded": "1976",
+      "note": "An older Stevie song from her duo days with Lindsey, recorded late in the sessions. It took the place of Silver Springs, which was dropped to keep the album to one record.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Oh Daddy",
+      "time": "3:54",
+      "recorded": "1976",
+      "note": "Christine's song for Mick, whom the band called the Daddy, written as he and his wife Jenny Boyd were trying again. John's bass part was improvised in the studio.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Gold Dust Woman",
+      "time": "4:51",
+      "recorded": "1976",
+      "note": "The album ends in the dark. Stevie sings about Los Angeles and what it took from her, over harpsichord, dobro and a wash of guitar. The coda keeps going, and so does the howl.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Meanwhile…",
+  "world": [
+    {
+      "when": "25 May",
+      "what": "Star Wars opens in American cinemas, and lines form around the block."
+    },
+    {
+      "when": "13 July",
+      "what": "Lightning strikes knock out the power in New York City, leaving most of it dark for about a day."
+    },
+    {
+      "when": "16 August",
+      "what": "Elvis Presley dies at Graceland, in Memphis, aged 42."
+    },
+    {
+      "when": "5 September",
+      "what": "Voyager 1 launches, carrying a golden record of music and sounds from Earth."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "Never Mind the Bollocks, Here's the Sex Pistols",
+      "artist": "Sex Pistols"
+    },
+    {
+      "title": "Low",
+      "artist": "David Bowie"
+    },
+    {
+      "title": "Aja",
+      "artist": "Steely Dan"
+    },
+    {
+      "title": "Exodus",
+      "artist": "Bob Marley & the Wailers"
+    }
+  ],
+  "release": [
+    {
+      "label": "Released",
+      "value": "4 February 1977 (US) · 11 February 1977 (UK)"
+    },
+    {
+      "label": "Label",
+      "value": "Warner Bros."
+    },
+    {
+      "label": "Catalogue",
+      "value": "BSK 3010"
+    },
+    {
+      "label": "Producers",
+      "value": "Fleetwood Mac, Ken Caillat, Richard Dashut"
+    },
+    {
+      "label": "Studios",
+      "value": "Record Plant (Sausalito and Los Angeles), Criteria (Miami), Wally Heider, Sound City, Davlen, Producer's Workshop, Zellerbach Auditorium (Berkeley)"
+    },
+    {
+      "label": "Singles",
+      "value": "Go Your Own Way (December 1976) · Dreams (March 1977) · Don't Stop (April 1977) · You Make Loving Fun (September 1977)"
+    },
+    {
+      "label": "Chart peak",
+      "value": "US 1 (31 weeks) · UK 1"
+    },
+    {
+      "label": "Award",
+      "value": "Grammy, Album of the Year (1978)"
+    }
+  ],
+  "trivia": [
+    "The two wooden balls hanging from Mick Fleetwood's belt on the cover come from a lavatory chain. He had worn them on stage for years.",
+    "Silver Springs, one of Stevie's best songs from the sessions, was cut for time and ended up as the B-side of Go Your Own Way. It finally became a hit when the band played it on The Dance in 1997.",
+    "The tapes were run through the machines so many times that the drums started to fade. An engineer rescued them by syncing the worn reels to the safety copies by ear, one in each headphone.",
+    "Bill Clinton used Don't Stop as his 1992 campaign song, and the Rumours line-up reunited to play it at his inaugural gala in January 1993.",
+    "In 2020 a video of a man skateboarding, drinking cranberry juice and miming Dreams went viral, sending the song back into the Billboard Hot 100 43 years after it hit number one."
+  ],
+  "quiz": [
+    {
+      "question": "Where did Christine McVie record Songbird?",
+      "options": [
+        "Abbey Road, London",
+        "Record Plant, Sausalito",
+        "Zellerbach Auditorium, Berkeley",
+        "Criteria Studios, Miami"
+      ],
+      "answer": 3,
+      "explanation": "Alone at a piano in an empty concert hall on the Berkeley campus, through the night."
+    },
+    {
+      "question": "Which song is credited to all five members?",
+      "options": [
+        "The Chain",
+        "Go Your Own Way",
+        "Dreams",
+        "Don't Stop"
+      ],
+      "answer": 1,
+      "explanation": "The Chain was stitched together from several pieces, and everyone gets a writing credit."
+    },
+    {
+      "question": "Which Rumours song became the band's only US number one single?",
+      "options": [
+        "Go Your Own Way",
+        "You Make Loving Fun",
+        "Don't Stop",
+        "Dreams"
+      ],
+      "answer": 4,
+      "explanation": "Dreams reached number one on the Billboard Hot 100 in June 1977."
+    },
+    {
+      "question": "What did Christine tell John that You Make Loving Fun was about?",
+      "options": [
+        "Her new car",
+        "Her dog",
+        "Her mother",
+        "The band's tour bus"
+      ],
+      "answer": 2,
+      "explanation": "It was really about her new boyfriend, the band's lighting director."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Picked for this album.",
+  "shop": [
+    {
+      "title": "Own the record",
+      "subtitle": "The album itself, in the format you play.",
+      "items": [
+        {
+          "kind": "Vinyl LP",
+          "name": "Rumours (Vinyl LP)",
+          "note": "The standard reissue, cut from the 2004 remaster.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Fleetwood+Mac+Rumours+vinyl+LP&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinyl LP",
+          "name": "Rumours (Light Blue Vinyl, limited)",
+          "note": "A limited coloured pressing from 2026, while it lasts.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Fleetwood+Mac+Rumours+light+blue+vinyl&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "CD",
+          "name": "Rumours (Expanded Edition, 3CD)",
+          "note": "The album plus Silver Springs, live tracks from 1977 and early versions from the sessions.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Fleetwood+Mac+Rumours+expanded+edition+3CD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinyl / CD",
+          "name": "Rumours Live",
+          "note": "The band at the Forum in Inglewood on 29 August 1977, released in full in 2023.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Fleetwood+Mac+Rumours+Live+1977+Forum&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Go deeper",
+      "subtitle": "For after the last track.",
+      "items": [
+        {
+          "kind": "Book",
+          "name": "Making Rumours: The Inside Story of the Classic Fleetwood Mac Album",
+          "note": "Ken Caillat's day-by-day account from behind the desk.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Making+Rumours+Ken+Caillat&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Play On: Now, Then, and Fleetwood Mac",
+          "note": "Mick Fleetwood's 2014 memoir.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Mick+Fleetwood+Play+On+memoir&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Novel",
+          "name": "Daisy Jones & The Six",
+          "note": "Taylor Jenkins Reid's novel about a 1970s band falling apart in the studio, inspired by this era of Fleetwood Mac.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Daisy+Jones+and+The+Six+Taylor+Jenkins+Reid&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Film",
+          "name": "The Dance",
+          "note": "The 1997 reunion concert of the Rumours line-up, where Silver Springs finally got its due.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Fleetwood+Mac+The+Dance+Blu-ray&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

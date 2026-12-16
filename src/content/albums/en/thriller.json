@@ -1,0 +1,416 @@
+{
+  "slug": "thriller",
+  "title": "Thriller",
+  "artist": "Michael Jackson",
+  "year": 1982,
+  "label": "Epic",
+  "genre": "Pop / post-disco",
+  "length": "42:16",
+  "publishDate": "2026-12-21T00:00:00+01:00",
+  "accent": "#C21E2E",
+  "cover": "",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "https://music.apple.com/album/thriller/269572838",
+  "amazonMusicEmbed": "",
+  "tagline": "A 24-year-old who felt Off the Wall had been overlooked sets out to make an album with no weak song. With Quincy Jones he worked through thirty songs, kept nine, and made the best-selling album of all time.",
+  "sessionsHeadline": "Thirty songs.\nNine survivors.",
+  "sessionsText": "Michael Jackson wanted an album where every song was a killer. He and Quincy Jones worked through about thirty songs at Westlake Recording Studios in Los Angeles, with engineer Bruce Swedien and a band drawn largely from Toto, on a budget of $750,000. Michael didn't write his lyrics down: he dictated songs into a recorder and sang them from memory, usually with the lights off. When the first mixes came back, everyone hated them, so the whole album was remixed from scratch and finished on 8 November, three weeks before it reached the shops.",
+  "sessions": [
+    {
+      "date": "14–16 Apr",
+      "label": "1982 · Los Angeles",
+      "tracks": "The Girl Is Mine with Paul McCartney, the first song on tape"
+    },
+    {
+      "date": "Aug",
+      "label": "1982 · Westlake, Studio A",
+      "tracks": "Main sessions start once Quincy Jones has finished Donna Summer's album: rhythm tracks for most of the songs"
+    },
+    {
+      "date": "Autumn",
+      "label": "1982 · Westlake A and B",
+      "tracks": "Beat It, with Eddie Van Halen soloing in one room while Michael sings in another · Human Nature and the new P.Y.T. arrive late · Vincent Price records his rap"
+    },
+    {
+      "date": "To 8 Nov",
+      "label": "1982 · Westlake",
+      "tracks": "Every song remixed after the first mixes disappoint; mastering finishes on 8 November"
+    }
+  ],
+  "lineupHeadline": "One voice.\nA room full of Toto.",
+  "musicians": [
+    {
+      "name": "Michael Jackson",
+      "instrument": "Vocals, co-producer",
+      "plays": "Lead vocals throughout; wrote Wanna Be Startin' Somethin', The Girl Is Mine, Beat It and Billie Jean"
+    },
+    {
+      "name": "Quincy Jones",
+      "instrument": "Producer",
+      "plays": "Picked the songs and ran the sessions; co-wrote P.Y.T."
+    },
+    {
+      "name": "Rod Temperton",
+      "instrument": "Songwriter",
+      "plays": "Wrote Baby Be Mine, Thriller and The Lady in My Life"
+    },
+    {
+      "name": "Paul McCartney",
+      "instrument": "Vocals",
+      "plays": "Duet on The Girl Is Mine"
+    },
+    {
+      "name": "Eddie Van Halen",
+      "instrument": "Guitar",
+      "plays": "The solo on Beat It"
+    },
+    {
+      "name": "Steve Lukather",
+      "instrument": "Guitars, bass",
+      "plays": "Guitars on The Girl Is Mine, Beat It and Human Nature; bass on Beat It"
+    },
+    {
+      "name": "Jeff Porcaro",
+      "instrument": "Drums",
+      "plays": "The Girl Is Mine, Beat It, Human Nature, The Lady in My Life"
+    },
+    {
+      "name": "Louis Johnson",
+      "instrument": "Bass",
+      "plays": "Wanna Be Startin' Somethin', Billie Jean, P.Y.T. and more"
+    },
+    {
+      "name": "Leon \"Ndugu\" Chancler",
+      "instrument": "Drums",
+      "plays": "Billie Jean, Baby Be Mine, P.Y.T."
+    },
+    {
+      "name": "Greg Phillinganes",
+      "instrument": "Keyboards, synths",
+      "plays": "Across most of the album"
+    },
+    {
+      "name": "Vincent Price",
+      "instrument": "Voice",
+      "plays": "The spoken rap at the end of Thriller"
+    },
+    {
+      "name": "Bruce Swedien",
+      "instrument": "Engineer",
+      "plays": "Recorded and mixed every track"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "Wanna Be Startin' Somethin'",
+      "time": "6:03",
+      "recorded": "Aug–Nov 1982",
+      "note": "Six minutes of nervous funk about gossip and pressure, built on an idea Michael had kept since Off the Wall. The closing chant, 'mama-se, mama-sa, ma-ma-coo-sa', is borrowed from Manu Dibango's Soul Makossa.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Baby Be Mine",
+      "time": "4:20",
+      "recorded": "Aug–Nov 1982",
+      "note": "Rod Temperton's smooth, synth-heavy dance song, and one of only two tracks never released as a single.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "The Girl Is Mine",
+      "time": "3:42",
+      "recorded": "14–16 Apr 1982",
+      "note": "The first single and the first song recorded, in April, with Paul McCartney trading lines with Michael over the same girl. It ends with the two of them bickering in spoken word.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Thriller",
+      "time": "5:58",
+      "recorded": "Aug–Nov 1982",
+      "note": "Temperton first called it Starlight, then chose Thriller because it sounded like something you could sell. He wrote Vincent Price's spoken rap in a taxi on the way to the studio, and Price nailed it in two takes. The howl is Michael's.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Beat It",
+      "time": "4:17",
+      "recorded": "Autumn 1982",
+      "note": "Quincy Jones asked Michael for a rock song, and this is his answer. Steve Lukather plays the riffs and the bass, Jeff Porcaro the drums, and Eddie Van Halen walks in to play the solo. The knocking at the start is Michael banging on a drum case.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Billie Jean",
+      "time": "4:57",
+      "recorded": "Aug–Nov 1982",
+      "note": "Louis Johnson's bass line and Ndugu Chancler's drums carry the whole song. Quincy wanted to cut the long intro; Michael refused, saying it was what made him want to dance. Some of the vocals were sung through a cardboard tube.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Human Nature",
+      "time": "4:06",
+      "recorded": "Autumn 1982",
+      "note": "Steve Porcaro of Toto wrote the music after a moment with his daughter at school. His rough demo was on the end of a tape of other songs, and Quincy heard it by chance. John Bettis wrote the words.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "P.Y.T. (Pretty Young Thing)",
+      "time": "3:58",
+      "recorded": "Autumn 1982",
+      "note": "Written by James Ingram and Quincy Jones after an earlier version was shelved. Listen for Janet and La Toya Jackson among the backing voices.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "The Lady in My Life",
+      "time": "5:00",
+      "recorded": "Aug–Nov 1982",
+      "note": "A slow ballad to close the record. Quincy pushed Michael to sing it with more grit, and the pleading ad-libs in the last minute are the result.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Meanwhile…",
+  "world": [
+    {
+      "when": "11 June",
+      "what": "E.T. the Extra-Terrestrial opens in American cinemas. Michael later narrates the E.T. storybook record for Quincy Jones."
+    },
+    {
+      "when": "11 July",
+      "what": "Italy beat West Germany 3–1 in Madrid to win the football World Cup, with Paolo Rossi as top scorer."
+    },
+    {
+      "when": "1 October",
+      "what": "Sony puts the first compact disc player on sale in Japan."
+    },
+    {
+      "when": "2 December",
+      "what": "Three days after this album comes out, Barney Clark becomes the first person to receive a permanent artificial heart."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "Nebraska",
+      "artist": "Bruce Springsteen"
+    },
+    {
+      "title": "1999",
+      "artist": "Prince"
+    },
+    {
+      "title": "Rio",
+      "artist": "Duran Duran"
+    },
+    {
+      "title": "The Number of the Beast",
+      "artist": "Iron Maiden"
+    }
+  ],
+  "release": [
+    {
+      "label": "Released",
+      "value": "29 November 1982"
+    },
+    {
+      "label": "Label",
+      "value": "Epic"
+    },
+    {
+      "label": "Catalogue",
+      "value": "QE 38112 (US) · EPC 85930 (UK)"
+    },
+    {
+      "label": "Producer",
+      "value": "Quincy Jones · co-produced by Michael Jackson"
+    },
+    {
+      "label": "Studios",
+      "value": "Westlake Recording Studios, Los Angeles"
+    },
+    {
+      "label": "Singles",
+      "value": "The Girl Is Mine · Billie Jean · Beat It · Wanna Be Startin' Somethin' · Human Nature · P.Y.T. · Thriller"
+    },
+    {
+      "label": "Chart peak",
+      "value": "US 1 (37 weeks) · UK 1"
+    }
+  ],
+  "trivia": [
+    "Seven of the nine songs were released as singles, and all seven reached the US Top 10.",
+    "On the cover Michael wears a white suit that belonged to the photographer, Dick Zimmerman. Inside the gatefold, a tiger cub rests on his leg; he kept it away from his face in case it scratched him.",
+    "After Michael moonwalked through Billie Jean on the Motown 25 TV special in May 1983, the album sold about a million copies a week.",
+    "It won a record eight Grammys in a single night in February 1984, including Album of the Year.",
+    "A cover of Yellow Magic Orchestra's Behind the Mask was recorded for the album but dropped over a royalties dispute."
+  ],
+  "quiz": [
+    {
+      "question": "Who plays the guitar solo on Beat It?",
+      "options": [
+        "Steve Lukather",
+        "Eddie Van Halen",
+        "Carlos Santana",
+        "Slash"
+      ],
+      "answer": 2,
+      "explanation": "Quincy Jones called Eddie Van Halen, who at first thought the phone call was a prank."
+    },
+    {
+      "question": "What was the title track called before it became Thriller?",
+      "options": [
+        "Creepshow",
+        "After Dark",
+        "Starlight",
+        "Moonlight Mile"
+      ],
+      "answer": 3,
+      "explanation": "Rod Temperton called it Starlight, then picked Thriller for its marketing appeal."
+    },
+    {
+      "question": "Which horror actor delivers the spoken rap on Thriller?",
+      "options": [
+        "Christopher Lee",
+        "Boris Karloff",
+        "Peter Cushing",
+        "Vincent Price"
+      ],
+      "answer": 4,
+      "explanation": "Vincent Price recorded it in two takes."
+    },
+    {
+      "question": "How many Grammys did the album win in one night?",
+      "options": [
+        "Eight",
+        "Five",
+        "Eleven",
+        "Three"
+      ],
+      "answer": 1,
+      "explanation": "A record eight, at the 1984 ceremony."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Picked for this album.",
+  "shop": [
+    {
+      "title": "Own the record",
+      "subtitle": "The album itself, in the format you play.",
+      "items": [
+        {
+          "kind": "Vinyl LP",
+          "name": "Thriller (LP, gatefold)",
+          "note": "The original nine songs in the gatefold sleeve, tiger cub included.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Michael+Jackson+Thriller+vinyl&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinyl LP",
+          "name": "Thriller (40th Anniversary, alternate sleeve)",
+          "note": "The 2022 anniversary pressing with a new cover.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Michael+Jackson+Thriller+40th+anniversary+vinyl&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "2CD",
+          "name": "Thriller 40",
+          "note": "The album plus a bonus disc of songs from the sessions, released in 2022.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Michael+Jackson+Thriller+40+CD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinyl LP",
+          "name": "Thriller (MoFi UltraDisc One-Step, 180g)",
+          "note": "The audiophile pressing, cut from the original analogue master tapes. Pricey and limited.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Thriller+Mobile+Fidelity+One-Step&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Go deeper",
+      "subtitle": "For after the last track.",
+      "items": [
+        {
+          "kind": "Book",
+          "name": "Moonwalk",
+          "note": "Michael Jackson's own 1988 autobiography, including how Thriller was made.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Michael+Jackson+Moonwalk+autobiography&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Q: The Autobiography of Quincy Jones",
+          "note": "The producer's life story, from Seattle jazz clubs to Westlake.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Q+The+Autobiography+of+Quincy+Jones&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Making Michael: Inside the Career of Michael Jackson",
+          "note": "Mike Smallcombe's detailed account of the studio years.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Making+Michael+Mike+Smallcombe&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "In the Studio with Michael Jackson",
+          "note": "Engineer Bruce Swedien on recording Thriller, from the man at the desk.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Bruce+Swedien+In+the+Studio+with+Michael+Jackson&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

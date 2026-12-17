@@ -1,0 +1,415 @@
+{
+  "slug": "astral-weeks",
+  "title": "Astral Weeks",
+  "artist": "Van Morrison",
+  "year": 1968,
+  "label": "Warner Bros.",
+  "genre": "Folk rock · jazz",
+  "length": "47:10",
+  "publishDate": "2026-12-20T00:00:00",
+  "accent": "#7E6BA8",
+  "tagline": "Un ventitreenne di Belfast, bloccato da una disputa contrattuale e quasi senza soldi a Boston, entra in uno studio di New York con una manciata di canzoni sulla casa, l'amore e la memoria. Un gruppo di jazzisti che non le ha mai sentite lo segue dal vivo, take dopo take, e in tre serate nasce un disco che non somiglia a nient'altro.",
+  "cover": "/images/Van_Morrison_Astral_Weeks.jpg",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "https://music.apple.com/album/astral-weeks/1031002336",
+  "amazonMusicEmbed": "",
+  "sessionsHeadline": "Jazzisti che non avevano\nmai sentito le canzoni.",
+  "sessionsText": "Dopo la morte improvvisa del suo produttore Bert Berns, Van Morrison restò legato alla Bang Records e non poteva incidere. Si trasferì a Cambridge, nel Massachusetts, suonò in piccoli locali con un contrabbassista e un flautista e diede forma a queste canzoni alla chitarra acustica. Quando la Warner Bros. lo liberò dal contratto, il produttore Lewis Merenstein ingaggiò esperti jazzisti di New York al posto del suo trio di Boston. Morrison cantava e suonava in una cabina, la band lo seguiva in cuffia e quasi tutto fu registrato dal vivo. Archi e fiati, arrangiati da Larry Fallon, furono le uniche aggiunte successive.",
+  "sessions": [
+    {
+      "date": "25 set",
+      "label": "1968 · Century Sound, New York",
+      "tracks": "Cyprus Avenue · Madame George · Beside You · Astral Weeks, tutte in una sola serata di quattro ore"
+    },
+    {
+      "date": "1 ott",
+      "label": "1968 · Century Sound, New York",
+      "tracks": "Un secondo tentativo con Barry Kornfeld alla chitarra. Secondo quasi tutte le fonti, nulla finì sul disco"
+    },
+    {
+      "date": "15 ott",
+      "label": "1968 · Century Sound, New York",
+      "tracks": "The Way Young Lovers Do · Sweet Thing · Ballerina · Slim Slow Slider"
+    },
+    {
+      "date": "Dopo",
+      "label": "1968 · New York",
+      "tracks": "Gli archi e i fiati di Larry Fallon sovraincisi sulle registrazioni dal vivo"
+    }
+  ],
+  "lineupHeadline": "Un cantante.\nUna sezione ritmica jazz.",
+  "musicians": [
+    {
+      "name": "Van Morrison",
+      "instrument": "Voce, chitarra acustica",
+      "plays": "Cantava e suonava in cabina, quasi sempre dal vivo con la band"
+    },
+    {
+      "name": "Richard Davis",
+      "instrument": "Contrabbasso",
+      "plays": "Tutti i brani. Merenstein disse che ogni pezzo lo guida Richard"
+    },
+    {
+      "name": "Jay Berliner",
+      "instrument": "Chitarra classica e acustica",
+      "plays": "Le linee di chitarra a corde di nylon che rispondono alla voce"
+    },
+    {
+      "name": "Connie Kay",
+      "instrument": "Batteria",
+      "plays": "Spazzole e piatti leggeri, prestato dal Modern Jazz Quartet"
+    },
+    {
+      "name": "John Payne",
+      "instrument": "Flauto, sax soprano",
+      "plays": "Dal trio di Boston; chiese di partecipare e ci riuscì. Sax soprano in Slim Slow Slider"
+    },
+    {
+      "name": "Warren Smith Jr.",
+      "instrument": "Percussioni, vibrafono",
+      "plays": "Il vibrafono luccicante di Ballerina e Sweet Thing"
+    },
+    {
+      "name": "Larry Fallon",
+      "instrument": "Arrangiatore, direttore, clavicembalo",
+      "plays": "Archi e fiati; clavicembalo in Cyprus Avenue"
+    },
+    {
+      "name": "Barry Kornfeld",
+      "instrument": "Chitarra acustica",
+      "plays": "The Way Young Lovers Do"
+    },
+    {
+      "name": "Lewis Merenstein",
+      "instrument": "Produttore",
+      "plays": "Scelse i jazzisti e lasciò girare il nastro"
+    },
+    {
+      "name": "Brooks Arthur",
+      "instrument": "Tecnico del suono",
+      "plays": "Proprietario del Century Sound, al banco in tutte le sessioni"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "Astral Weeks",
+      "time": "7:06",
+      "recorded": "25 set 1968",
+      "note": "L'ultima delle quattro canzoni incise la prima sera. Il titolo viene da un quadro sulla proiezione astrale che Morrison vide a casa di un amico a Belfast, e lui la descrisse come una canzone sulla rinascita. Ascolta come il contrabbasso di Richard Davis sembra guidare tutti, Morrison compreso.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Beside You",
+      "time": "5:16",
+      "recorded": "25 set 1968",
+      "note": "Solo voce, la chitarra a corde di nylon di Jay Berliner e il contrabbasso di Davis, con un flauto di cui nessuno ricorda il nome. Morrison l'aveva provata come brano rock ai tempi della Bang; qui diventa un inno lento e inquieto.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Sweet Thing",
+      "time": "4:25",
+      "recorded": "15 ott 1968",
+      "note": "Una canzone d'amore piena di giardini e promesse, la più calda dell'album. I Waterboys la incisero in Fisherman's Blues, ed è diventata uno dei brani di Morrison più reinterpretati.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Cyprus Avenue",
+      "time": "7:00",
+      "recorded": "25 set 1968",
+      "note": "Prende il nome da una vera strada alberata della zona est di Belfast. Un ragazzo guarda una ragazza a cui non riesce a parlare, e la canzone trasforma quella timidezza in qualcosa di simile a una trance. Larry Fallon suona il clavicembalo. Negli anni Settanta Morrison chiudeva spesso i concerti con questo brano.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "The Way Young Lovers Do",
+      "time": "3:18",
+      "recorded": "15 ott 1968",
+      "note": "La canzone più breve e luminosa: un valzer con una band jazz che swinga e i fiati sopra. Alcuni studiosi sostengono che questa take venga invece dalla sessione abbandonata del 1 ottobre.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Madame George",
+      "time": "9:45",
+      "recorded": "25 set 1968",
+      "note": "Il cuore emotivo dell'album: un addio a una misteriosa figura di Belfast, cantato per quasi dieci minuti. In origine si chiamava Madame Joy. Finisce con il narratore che va verso il treno, salutando ancora e ancora.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Ballerina",
+      "time": "7:03",
+      "recorded": "15 ott 1968",
+      "note": "La canzone più vecchia del disco, scritta nel 1966 quando Morrison era ancora nei Them. Il vibrafono di Warren Smith Jr. brilla sullo sfondo, e la voce sale più in alto che in qualsiasi altro punto del disco.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Slim Slow Slider",
+      "time": "3:17",
+      "recorded": "15 ott 1968",
+      "note": "L'ultima canzone registrata e l'ultima che ascolti. John Payne passa al sax soprano. La take durava molto di più, e il disco si ferma semplicemente dove cade il taglio.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Intanto…",
+  "world": [
+    {
+      "when": "5 novembre",
+      "what": "Richard Nixon viene eletto presidente degli Stati Uniti."
+    },
+    {
+      "when": "22 novembre",
+      "what": "Una settimana prima di questo album, i Beatles pubblicano il doppio album noto come White Album."
+    },
+    {
+      "when": "2 dicembre",
+      "what": "Ad Avola, in Sicilia, la polizia apre il fuoco sui braccianti in sciopero e ne uccide due."
+    },
+    {
+      "when": "24 dicembre",
+      "what": "L'Apollo 8, primo volo con equipaggio attorno alla Luna, fotografa la Terra che sorge sull'orizzonte lunare."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "The Beatles (White Album)",
+      "artist": "The Beatles"
+    },
+    {
+      "title": "Beggars Banquet",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "title": "Electric Ladyland",
+      "artist": "The Jimi Hendrix Experience"
+    },
+    {
+      "title": "Music from Big Pink",
+      "artist": "The Band"
+    }
+  ],
+  "release": [
+    {
+      "label": "Uscita",
+      "value": "29 novembre 1968 (USA) · settembre 1969 (Regno Unito)"
+    },
+    {
+      "label": "Etichetta",
+      "value": "Warner Bros.–Seven Arts"
+    },
+    {
+      "label": "Catalogo",
+      "value": "WS 1768"
+    },
+    {
+      "label": "Produttore",
+      "value": "Lewis Merenstein"
+    },
+    {
+      "label": "Tecnico del suono",
+      "value": "Brooks Arthur"
+    },
+    {
+      "label": "Studio",
+      "value": "Century Sound Studios, New York"
+    },
+    {
+      "label": "Copertina",
+      "value": "Foto di Joel Brodsky · direzione artistica di Ed Thrasher"
+    },
+    {
+      "label": "Singoli",
+      "value": "Nessuno"
+    },
+    {
+      "label": "Classifica",
+      "value": "Non entrò in classifica all'uscita · 55° nel Regno Unito dopo la ristampa del 2015"
+    }
+  ],
+  "trivia": [
+    "I musicisti non avevano mai sentito le canzoni prima delle sessioni. Morrison parlava a malapena con loro, e il chitarrista Jay Berliner scherzò poi che gli era sembrato un lunghissimo jingle pubblicitario.",
+    "All'inizio l'album vendette poco e la Warner non lo promosse con un tour. È diventato disco d'oro negli Stati Uniti solo nel 2001, più di trent'anni dopo.",
+    "Nel 1979 il critico Lester Bangs scrisse che era il disco rock più importante della sua vita fino a quel momento.",
+    "Morrison suonò dal vivo tutte e otto le canzoni solo nel novembre 2008, in due concerti all'Hollywood Bowl, con il chitarrista originale Jay Berliner di nuovo sul palco.",
+    "Le due facciate hanno un titolo: la prima parte si chiama In the Beginning, la seconda Afterwards."
+  ],
+  "quiz": [
+    {
+      "question": "Dove fu registrato Astral Weeks?",
+      "options": [
+        "Abbey Road, Londra",
+        "Century Sound, New York",
+        "Sun Studio, Memphis",
+        "Gold Star, Los Angeles"
+      ],
+      "answer": 2,
+      "explanation": "Tutte le sessioni si svolsero ai Century Sound Studios di New York nell'autunno del 1968."
+    },
+    {
+      "question": "Da dove viene il titolo dell'album?",
+      "options": [
+        "Da un verso di Madame George",
+        "Da un romanzo di fantascienza",
+        "Da un quadro visto a casa di un amico",
+        "Da un cartello stradale di Belfast"
+      ],
+      "answer": 3,
+      "explanation": "Morrison vide dei disegni sulla proiezione astrale del suo amico Cecil McCartney."
+    },
+    {
+      "question": "Quale contrabbassista guidò di fatto le sessioni?",
+      "options": [
+        "Charles Mingus",
+        "Ron Carter",
+        "Carol Kaye",
+        "Richard Davis"
+      ],
+      "answer": 4,
+      "explanation": "Il produttore Lewis Merenstein disse che ogni brano è guidato da Richard Davis."
+    },
+    {
+      "question": "Come si chiamava in origine Madame George?",
+      "options": [
+        "Madame Joy",
+        "Lady Belfast",
+        "Miss Cyprus",
+        "Madame Rose"
+      ],
+      "answer": 1,
+      "explanation": "La canzone nacque come Madame Joy."
+    },
+    {
+      "question": "Quanto aspettò Morrison per suonare l'album intero dal vivo?",
+      "options": [
+        "Un anno",
+        "Dieci anni",
+        "Quarant'anni",
+        "Non lo fece mai"
+      ],
+      "answer": 3,
+      "explanation": "Suonò tutte e otto le canzoni per la prima volta all'Hollywood Bowl nel novembre 2008."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Scelti per questo album.",
+  "shop": [
+    {
+      "title": "Il disco",
+      "subtitle": "L'album, nel formato che preferisci.",
+      "items": [
+        {
+          "kind": "Vinile LP",
+          "name": "Astral Weeks (LP)",
+          "note": "Le otto canzoni come dovevano essere ascoltate, una facciata per ogni parte.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Van+Morrison+Astral+Weeks+vinile&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "CD",
+          "name": "Astral Weeks (Expanded Edition)",
+          "note": "La rimasterizzazione del 2015, con versioni lunghe e alternative di Beside You, Madame George, Ballerina e Slim Slow Slider.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Van+Morrison+Astral+Weeks+Expanded+Edition+CD&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "CD / Vinile",
+          "name": "Astral Weeks Live at the Hollywood Bowl",
+          "note": "I concerti del 2008 in cui Morrison suonò finalmente l'album intero, quarant'anni dopo.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Astral+Weeks+Live+at+the+Hollywood+Bowl&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinile LP",
+          "name": "Moondance",
+          "note": "Il seguito del 1970: più compatto, più luminoso, il disco che lo rese una star.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Van+Morrison+Moondance+vinile&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Per approfondire",
+      "subtitle": "Per quando finisce l'ultima traccia.",
+      "items": [
+        {
+          "kind": "Libro",
+          "name": "Astral Weeks: A Secret History of 1968",
+          "note": "Ryan H. Walsh racconta l'anno a Boston da cui nacque l'album, e la città strana che lo circondava (in inglese).",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Astral+Weeks+A+Secret+History+of+1968+Ryan+Walsh&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Libro",
+          "name": "Guida ragionevole al frastuono più atroce",
+          "note": "Gli scritti di Lester Bangs in italiano, con il suo celebre saggio su Astral Weeks.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Lester+Bangs+Guida+ragionevole+al+frastuono+più+atroce&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Libro",
+          "name": "Can You Feel the Silence? Van Morrison: A New Biography",
+          "note": "La biografia dettagliata e senza sconti di Clinton Heylin (in inglese).",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Can+You+Feel+the+Silence+Van+Morrison+Heylin&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Libro",
+          "name": "Lit Up Inside: Selected Lyrics",
+          "note": "I testi scelti da Morrison stesso, Astral Weeks compreso (in inglese).",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Van+Morrison+Lit+Up+Inside+Selected+Lyrics&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

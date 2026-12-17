@@ -317,7 +317,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "Thriller Custom Card",
+      "image": "/images/thriller-card-en.png"
+    },
+    {
+      "label": "Billie Jean Custom Card",
+      "image": "/images/thriller-billie-jean-en.png"
+    }
+  ],
   "shopIntro": "Picked for this album.",
   "shop": [
     {

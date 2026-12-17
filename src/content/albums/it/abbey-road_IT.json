@@ -1,0 +1,504 @@
+{
+  "slug": "abbey-road",
+  "title": "Abbey Road",
+  "artist": "The Beatles",
+  "year": 1969,
+  "label": "Apple",
+  "genre": "Rock",
+  "length": "47:03",
+  "publishDate": "2026-12-21T00:00:00+01:00",
+  "accent": "#3E7CB1",
+  "tagline": "Quattro Beatles che ormai a fatica sopportano di stare nella stessa stanza accettano di fare un ultimo disco come ai vecchi tempi, con George Martin al comando. Escono dallo studio, attraversano la strada e si lasciano dietro un addio di sedici minuti.",
+  "cover": "/images/Abbey_Road_Beatles.jpg",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "https://open.spotify.com/album/0ETFjACtuP2ADo6LFhL6HN",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "",
+  "amazonMusicEmbed": "",
+  "sessionsHeadline": "Un'ultima volta.\nCome ai vecchi tempi.",
+  "sessionsText": "Dopo le tese sessioni di Get Back del gennaio 1969, i Beatles erano vicini a sciogliersi. Paul chiese a George Martin di produrre un altro album come si faceva una volta, e Martin accettò solo a patto di poterlo fare come si deve. Le sessioni cominciarono ai Trident a febbraio, proseguirono in primavera agli EMI e agli Olympic, e presero forma tra luglio e agosto sul nuovo mixer a otto piste a transistor degli EMI. Raramente suonavano tutti insieme, ma il 20 agosto 1969 erano tutti e quattro in studio per l'ultima volta.",
+  "sessions": [
+    {
+      "date": "22 feb",
+      "label": "1969 · Trident Studios",
+      "tracks": "Le prime prove di I Want You (She's So Heavy), con Billy Preston all'organo, tre settimane dopo il concerto sul tetto"
+    },
+    {
+      "date": "Apr–mag",
+      "label": "1969 · EMI e Olympic",
+      "tracks": "Oh! Darling · Octopus's Garden · Something · You Never Give Me Your Money"
+    },
+    {
+      "date": "1 lug–15 ago",
+      "label": "1969 · EMI Studios",
+      "tracks": "Golden Slumbers · Carry That Weight · Here Comes the Sun · Maxwell's Silver Hammer · Come Together · il medley · Because · The End, e l'orchestra il 15 agosto"
+    },
+    {
+      "date": "20 ago",
+      "label": "1969 · EMI Studios",
+      "tracks": "Si decide la scaletta e I Want You viene tagliata a metà accordo. L'ultima volta dei quattro Beatles insieme in uno studio"
+    }
+  ],
+  "lineupHeadline": "Quattro Beatles.\nUn'ultima passeggiata.",
+  "musicians": [
+    {
+      "name": "John Lennon",
+      "instrument": "Voce, chitarra, pianoforte, Moog",
+      "plays": "Voce solista in Come Together, I Want You, Because, Sun King, Mean Mr. Mustard, Polythene Pam"
+    },
+    {
+      "name": "Paul McCartney",
+      "instrument": "Voce, basso, pianoforte, chitarra",
+      "plays": "Voce solista in Maxwell's Silver Hammer, Oh! Darling e quasi tutto il medley; canta Her Majesty da solo"
+    },
+    {
+      "name": "George Harrison",
+      "instrument": "Voce, chitarra, sintetizzatore Moog",
+      "plays": "Ha scritto e cantato Something e Here Comes the Sun; portò il Moog in studio"
+    },
+    {
+      "name": "Ringo Starr",
+      "instrument": "Batteria, voce",
+      "plays": "Ha scritto e cantato Octopus's Garden; il suo unico assolo di batteria in The End"
+    },
+    {
+      "name": "George Martin",
+      "instrument": "Produttore, arrangiatore, tastiere",
+      "plays": "Arrangiamenti orchestrali; clavicembalo elettrico in Because"
+    },
+    {
+      "name": "Billy Preston",
+      "instrument": "Organo Hammond",
+      "plays": "Something e I Want You (She's So Heavy)"
+    },
+    {
+      "name": "Geoff Emerick",
+      "instrument": "Tecnico del suono",
+      "plays": "Tornato con la band dopo averla lasciata durante il White Album"
+    },
+    {
+      "name": "Phil McDonald",
+      "instrument": "Tecnico del suono",
+      "plays": "Al mixer con Emerick per gran parte dell'album"
+    },
+    {
+      "name": "Alan Parsons",
+      "instrument": "Assistente tecnico",
+      "plays": "Un ventenne addetto ai nastri, che poi registrerà The Dark Side of the Moon"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "Come Together",
+      "time": "4:20",
+      "recorded": "lug 1969",
+      "note": "John Lennon la cominciò come canzone per la campagna elettorale di Timothy Leary, poi la trasformò in un indovinello di ritratti senza senso. Ascolta lo 'shoot me' sussurrato sotto il basso di Paul all'inizio di ogni strofa.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Something",
+      "time": "3:03",
+      "recorded": "apr–ago 1969",
+      "note": "Il primo lato A di George Harrison con i Beatles. Billy Preston suona l'organo, George Martin aggiunse gli archi ad agosto, e l'assolo di chitarra è uno dei più cantabili di sempre.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Maxwell's Silver Hammer",
+      "time": "3:27",
+      "recorded": "lug–ago 1969",
+      "note": "La canzoncina allegra di Paul su un assassino. Gli altri odiarono passarci sopra giorni interi. Il colpo metallico nel ritornello è una vera incudine, e George suona una delle prime linee di sintetizzatore Moog su un disco dei Beatles.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Oh! Darling",
+      "time": "3:27",
+      "recorded": "apr–ago 1969",
+      "note": "Paul voleva una voce che sembrasse reduce da una settimana di concerti, così arrivava presto e la cantava una volta al giorno finché non era abbastanza roca. John ha sempre detto che lui l'avrebbe cantata meglio.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Octopus's Garden",
+      "time": "2:51",
+      "recorded": "apr–lug 1969",
+      "note": "La seconda e ultima canzone scritta da Ringo per i Beatles. L'idea gli venne in Sardegna nel 1968, quando il capitano di una barca gli raccontò che i polpi raccolgono sassi luccicanti per il loro giardino. Le bollicine sono Ringo che soffia con una cannuccia in un bicchiere d'acqua.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "I Want You (She's So Heavy)",
+      "time": "7:47",
+      "recorded": "22 feb – 20 ago 1969",
+      "note": "La cosa più pesante mai registrata dai Beatles, e la canzone più lunga dei loro album normali: pochissime parole, l'organo di Billy Preston e un muro di rumore bianco. Il 20 agosto John disse al tecnico di tagliare il nastro lì. Silenzio.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Here Comes the Sun",
+      "time": "3:05",
+      "recorded": "lug–ago 1969",
+      "note": "George la scrisse nel giardino di Eric Clapton, nel primo giorno di sole dopo un lungo inverno di riunioni alla Apple. John non c'era per la base: si stava riprendendo da un incidente d'auto in Scozia.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Because",
+      "time": "2:45",
+      "recorded": "1–5 ago 1969",
+      "note": "Yoko Ono suonava al pianoforte la Sonata al chiaro di luna di Beethoven e John le chiese di suonare gli accordi al contrario. John, Paul e George cantarono la loro armonia a tre voci per tre volte: nove voci. George Martin suona il clavicembalo elettrico.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "You Never Give Me Your Money",
+      "time": "4:02",
+      "recorded": "mag–ago 1969",
+      "note": "L'inizio del medley di sedici minuti del lato B. Paul racconta le liti sui soldi alla Apple, poi la canzone scivola in una fuga dalla città e in una filastrocca per bambini.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Sun King",
+      "time": "2:26",
+      "recorded": "24–29 lug 1969",
+      "note": "Il sogno di John su un re sole, con il verso dei grilli e un'ultima strofa in un finto italiano mescolato allo spagnolo: 'quando paramucho mi amore defelice corazón'. Non provate a tradurla.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Mean Mr. Mustard",
+      "time": "1:06",
+      "recorded": "24–29 lug 1969",
+      "note": "Una canzone che John scrisse in India nel 1968. All'inizio Pam era il 'fratello' di Mustard: la parola fu cambiata per legare le due canzoni.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Polythene Pam",
+      "time": "1:12",
+      "recorded": "25–30 lug 1969",
+      "note": "Un altro abbozzo indiano di John, cantato con un forte accento di Liverpool, su una ragazza che a suo dire si vestiva di polietilene. Si schianta subito nella canzone dopo.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "She Came In Through the Bathroom Window",
+      "time": "1:57",
+      "recorded": "25–30 lug 1969",
+      "note": "La canzone di Paul su una fan che entrò davvero in casa sua, a Londra, dalla finestra del bagno. Joe Cocker la incise prima che uscisse la versione dei Beatles.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Golden Slumbers",
+      "time": "1:31",
+      "recorded": "2 lug – 15 ago 1969",
+      "note": "Paul trovò una vecchia ninna nanna del poeta seicentesco Thomas Dekker sul pianoforte di suo padre a Liverpool. Non sapeva leggere la musica, così scrisse una melodia sua per quelle parole.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Carry That Weight",
+      "time": "1:36",
+      "recorded": "2 lug – 15 ago 1969",
+      "note": "Tutti e quattro i Beatles cantano il ritornello insieme. I fiati riportano la melodia di You Never Give Me Your Money, come se tutta la storia tornasse indietro.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "The End",
+      "time": "2:05",
+      "recorded": "23 lug – 18 ago 1969",
+      "note": "L'unico assolo di batteria di Ringo su un disco dei Beatles, poi Paul, George e John si passano la chitarra due battute a testa. L'ultimo verso è quello che tutti citano: l'amore che prendi è uguale all'amore che dai.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Her Majesty",
+      "time": "0:23",
+      "recorded": "2 lug 1969",
+      "note": "Ventitré secondi. Paul voleva toglierla dal medley, ma al tecnico era stato detto di non buttare mai niente, così la attaccò in fondo al nastro dopo qualche secondo di silenzio. Diventò una delle prime tracce nascoste del rock.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Nel frattempo…",
+  "world": [
+    {
+      "when": "30 gennaio",
+      "what": "Tre settimane prima dell'inizio di queste sessioni, i Beatles suonano il loro ultimo concerto, sul tetto degli uffici Apple a Savile Row."
+    },
+    {
+      "when": "20 luglio",
+      "what": "L'Apollo 11 atterra sulla Luna. Il giorno dopo John è tornato dalla Scozia e la band registra Come Together."
+    },
+    {
+      "when": "15–18 agosto",
+      "what": "Woodstock porta circa 400.000 persone in una fattoria nello stato di New York, mentre i Beatles finiscono le sovraincisioni a Londra."
+    },
+    {
+      "when": "29 ottobre",
+      "what": "Parte il primo messaggio su ARPANET, la rete da cui nascerà internet."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "Led Zeppelin II",
+      "artist": "Led Zeppelin"
+    },
+    {
+      "title": "Let It Bleed",
+      "artist": "The Rolling Stones"
+    },
+    {
+      "title": "In the Court of the Crimson King",
+      "artist": "King Crimson"
+    },
+    {
+      "title": "Tommy",
+      "artist": "The Who"
+    }
+  ],
+  "release": [
+    {
+      "label": "Uscita",
+      "value": "26 settembre 1969 (Regno Unito) · 1 ottobre 1969 (USA)"
+    },
+    {
+      "label": "Etichetta",
+      "value": "Apple"
+    },
+    {
+      "label": "Catalogo",
+      "value": "PCS 7088 (Regno Unito) · SO-383 (USA)"
+    },
+    {
+      "label": "Produttore",
+      "value": "George Martin"
+    },
+    {
+      "label": "Tecnici del suono",
+      "value": "Geoff Emerick · Phil McDonald"
+    },
+    {
+      "label": "Studi",
+      "value": "EMI Studios (Abbey Road) · Olympic · Trident, Londra"
+    },
+    {
+      "label": "Copertina",
+      "value": "Foto di Iain Macmillan, 8 agosto 1969"
+    },
+    {
+      "label": "Singolo",
+      "value": "Something / Come Together (doppio lato A, ottobre 1969)"
+    },
+    {
+      "label": "Classifica",
+      "value": "N. 1 nel Regno Unito per 17 settimane · N. 1 negli USA per 11 settimane"
+    },
+    {
+      "label": "Premi",
+      "value": "Grammy per la migliore registrazione non classica"
+    }
+  ],
+  "trivia": [
+    "Il titolo provvisorio era Everest, come le sigarette che fumava il tecnico Geoff Emerick. Nessuno aveva voglia di volare sull'Himalaya per la copertina, così uscirono in strada.",
+    "La copertina fu scattata la mattina dell'8 agosto 1969. Iain Macmillan salì su una scaletta mentre un vigile fermava il traffico, e fece sei scatti. Fu scelto il quinto.",
+    "Paul è scalzo e non va al passo con gli altri: per i fan era un indizio della leggenda 'Paul è morto'. La targa del Maggiolino bianco, LMW 281F, continuava a essere rubata.",
+    "In copertina non c'è né il nome della band né il titolo. Dopo l'album gli EMI Studios furono ribattezzati Abbey Road Studios, e nel 2010 le strisce pedonali sono state tutelate come bene storico.",
+    "È l'ultimo album registrato dai Beatles, ma non l'ultimo pubblicato: Let It Be, registrato prima, uscì a maggio 1970."
+  ],
+  "quiz": [
+    {
+      "question": "Qual era il titolo provvisorio dell'album?",
+      "options": [
+        "Get Back",
+        "Everest",
+        "Four Sides",
+        "Zebra"
+      ],
+      "answer": 2,
+      "explanation": "Everest, come le sigarette di Geoff Emerick. Poi decisero di non andare sull'Himalaya per la foto."
+    },
+    {
+      "question": "Dove venne a Ringo l'idea di Octopus's Garden?",
+      "options": [
+        "Su una spiaggia della Cornovaglia",
+        "In un acquario di Liverpool",
+        "Su una barca in Sardegna",
+        "In vacanza in Grecia"
+      ],
+      "answer": 3,
+      "explanation": "In Sardegna nel 1968, quando un capitano gli raccontò come i polpi costruiscono il loro giardino."
+    },
+    {
+      "question": "Quale Beatle mancava alla registrazione della base di Here Comes the Sun?",
+      "options": [
+        "Paul McCartney",
+        "Ringo Starr",
+        "George Harrison",
+        "John Lennon"
+      ],
+      "answer": 4,
+      "explanation": "John si stava riprendendo da un incidente d'auto in Scozia."
+    },
+    {
+      "question": "Cosa fecero insieme i Beatles per l'ultima volta il 20 agosto 1969?",
+      "options": [
+        "Suonare dal vivo",
+        "Un servizio fotografico",
+        "Lavorare tutti e quattro in uno studio",
+        "Una conferenza stampa"
+      ],
+      "answer": 3,
+      "explanation": "Finirono I Want You e decisero la scaletta. Fu l'ultima volta di tutti e quattro insieme in studio."
+    },
+    {
+      "question": "Quale brano ispirò gli accordi di Because?",
+      "options": [
+        "La Sonata al chiaro di luna di Beethoven suonata al contrario",
+        "L'Aria sulla quarta corda di Bach",
+        "Clair de Lune di Debussy",
+        "Il Requiem di Mozart"
+      ],
+      "answer": 1,
+      "explanation": "Yoko Ono suonava la Sonata al chiaro di luna e John le chiese di suonarne gli accordi al contrario."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Scelti per questo album.",
+  "shop": [
+    {
+      "title": "Il disco",
+      "subtitle": "L'album, nel formato che preferisci.",
+      "items": [
+        {
+          "kind": "Vinile LP",
+          "name": "Abbey Road (50th Anniversary, mix 2019, 180g)",
+          "note": "Il missaggio di Giles Martin e Sam Okell, fatto dai nastri originali a otto piste.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Beatles+Abbey+Road+50th+anniversary+vinile&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinile 3LP",
+          "name": "Abbey Road (50th Anniversary Deluxe)",
+          "note": "Il mix 2019 più due dischi di prove e demo dalle sessioni.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Beatles+Abbey+Road+3LP+deluxe+vinile&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "3CD + Blu-ray",
+          "name": "Abbey Road (Super Deluxe Edition)",
+          "note": "Sessioni, demo, un libro rilegato e l'album in Dolby Atmos e 5.1.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Beatles+Abbey+Road+Super+Deluxe+3CD+Blu-ray&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "CD",
+          "name": "Abbey Road (mix 2019)",
+          "note": "L'album su un solo disco, nel missaggio dell'anniversario.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Beatles+Abbey+Road+CD+2019&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Per approfondire",
+      "subtitle": "Per quando finisce l'ultima traccia.",
+      "items": [
+        {
+          "kind": "Libro",
+          "name": "Solid State: The Story of Abbey Road and the End of the Beatles",
+          "note": "Il libro di Kenneth Womack su come il nuovo mixer a otto piste ha dato forma all'album (in inglese).",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Solid+State+Abbey+Road+Kenneth+Womack&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Libro",
+          "name": "Here, There and Everywhere: My Life Recording the Music of the Beatles",
+          "note": "Le memorie di Geoff Emerick, dalla sedia del tecnico (in inglese).",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Geoff+Emerick+Here+There+and+Everywhere&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Libro",
+          "name": "The Complete Beatles Recording Sessions",
+          "note": "Il diario giorno per giorno di Mark Lewisohn, costruito sugli archivi EMI (in inglese).",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Mark+Lewisohn+Complete+Beatles+Recording+Sessions&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Film",
+          "name": "The Beatles: Get Back",
+          "note": "Il documentario di Peter Jackson sulle sessioni del gennaio 1969, dove compaiono le prime versioni di diverse canzoni.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=The+Beatles+Get+Back+Peter+Jackson+Blu-ray&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

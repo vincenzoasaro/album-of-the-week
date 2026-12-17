@@ -1,0 +1,407 @@
+{
+  "slug": "unknown-pleasures",
+  "title": "Unknown Pleasures",
+  "artist": "Joy Division",
+  "year": 1979,
+  "label": "Factory",
+  "genre": "Post-punk",
+  "length": "39:24",
+  "publishDate": "2026-12-21T00:00:00+01:00",
+  "accent": "#D8D3C4",
+  "tagline": "Quattro ragazzi di Salford e Macclesfield passano tre fine settimana in uno studio di Stockport con un produttore che sente spazio dove loro sentono rumore. Martin Hannett riduce la loro furia dal vivo a echi e silenzi, e la band lo detesta. Quasi mezzo secolo dopo, suona ancora come il futuro.",
+  "cover": "/images/Joy_Division_-_Unknown_Pleasures.jpg",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "https://music.apple.com/album/1476702180",
+  "amazonMusicEmbed": "",
+  "sessionsHeadline": "Tre fine settimana a Stockport.\nUn produttore a caccia di silenzio.",
+  "sessionsText": "Dal vivo i Joy Division erano veloci e rumorosi. Il loro primo tentativo di album, per la RCA nel 1978, fu rovinato ai loro occhi dai sintetizzatori aggiunti a loro insaputa, e si ricomprarono i nastri. Quando la nuova etichetta di Tony Wilson, la Factory, si offrì di pagare un disco, il produttore Martin Hannett li portò agli Strawberry Studios di Stockport. Registrò ogni tamburo da solo, fece passare i suoni attraverso delay digitali ed eco a nastro, e aggiunse vetri rotti, l'ascensore dello studio e chitarre al contrario. Hook e Sumner pensarono che avesse reso le loro canzoni cupe e lente. A Morris e Curtis piacque moltissimo.",
+  "sessions": [
+    {
+      "date": "Mag",
+      "label": "1978 · Arrow Studios, Manchester",
+      "tracks": "Un album per la RCA, accantonato dopo che la band contestò i sintetizzatori aggiunti nel missaggio; si ricomprarono i nastri"
+    },
+    {
+      "date": "Gen",
+      "label": "1979 · BBC, Londra",
+      "tracks": "Session per John Peel: Exercise One · Insight · She's Lost Control · Transmission"
+    },
+    {
+      "date": "1–17 apr",
+      "label": "1979 · Strawberry Studios, Stockport",
+      "tracks": "Tutte e dieci le canzoni registrate e missate in tre fine settimana, più gli scarti poi usciti su Still"
+    },
+    {
+      "date": "15 giu",
+      "label": "1979 · Factory Records",
+      "tracks": "10.000 copie stampate come FACT 10, il primo album dell'etichetta"
+    }
+  ],
+  "lineupHeadline": "Quattro musicisti.\nUn Martin Hannett.",
+  "musicians": [
+    {
+      "name": "Ian Curtis",
+      "instrument": "Voce",
+      "plays": "Autore di tutti i testi; risponde a Hook in Interzone"
+    },
+    {
+      "name": "Bernard Sumner",
+      "instrument": "Chitarra, tastiere",
+      "plays": "Chitarra in tutto il disco; il sintetizzatore costruito da lui in I Remember Nothing"
+    },
+    {
+      "name": "Peter Hook",
+      "instrument": "Basso, voce",
+      "plays": "Basso suonato in alto come una chitarra solista; voce principale in Interzone"
+    },
+    {
+      "name": "Stephen Morris",
+      "instrument": "Batteria, percussioni",
+      "plays": "Batteria e sintetizzatore di batteria; una pistola finta in I Remember Nothing"
+    },
+    {
+      "name": "Martin Hannett",
+      "instrument": "Produttore, effetti, sintetizzatori",
+      "plays": "Ha plasmato tutto il suono, dai delay ai vetri rotti"
+    },
+    {
+      "name": "Chris Nagle",
+      "instrument": "Tecnico del suono",
+      "plays": "Al mixer degli Strawberry"
+    },
+    {
+      "name": "Rob Gretton",
+      "instrument": "Manager",
+      "plays": "Rompe bottiglie in I Remember Nothing"
+    },
+    {
+      "name": "Peter Saville",
+      "instrument": "Grafica di copertina",
+      "plays": "Ha trasformato un grafico scientifico nella copertina"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "Disorder",
+      "time": "3:36",
+      "recorded": "apr 1979",
+      "note": "La porta si apre di colpo: la batteria di Stephen Morris, poi il basso di Peter Hook che porta la melodia in alto sul manico. Morris racconta che in studio sentì per la prima volta chiaramente le parole di Ian Curtis; prima era sicuro di un solo verso. Dal vivo, dopo questo brano, crollava.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Day of the Lords",
+      "time": "4:48",
+      "recorded": "apr 1979",
+      "note": "Lento, pesante, inchiodato al muro. Morris lo accosta a I Remember Nothing come i pezzi più gelidi dell'album, e ricorda che la band lo registrò in circa un pomeriggio.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Candidate",
+      "time": "3:05",
+      "recorded": "apr 1979",
+      "note": "Nato durante un soundcheck: Morris e Hook improvvisavano mentre Martin Hannett provava la batteria, e lui lasciò girare il nastro. Curtis scrisse il testo in fretta. Secondo Morris il titolo viene dal film Va' e uccidi (The Manchurian Candidate).",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Insight",
+      "time": "4:30",
+      "recorded": "apr 1979",
+      "note": "La prima volta che si sente il sintetizzatore di batteria di Morris, con l'effetto 'laser' ottenuto alzando al massimo il filtro. Non c'è un vero ritornello, solo sbalzi tra calma e rabbia. Hannett fece cantare Curtis attraverso una linea telefonica per far sembrare la voce lontana.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "New Dawn Fades",
+      "time": "4:48",
+      "recorded": "apr 1979",
+      "note": "Il brano più lento del lato A, costruito sulla chitarra di Bernard Sumner e su Curtis nel suo registro più basso. Hannett cancellò per sbaglio i piatti di Morris. La cover di Moby finì poi nel film Heat di Michael Mann.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "She's Lost Control",
+      "time": "3:56",
+      "recorded": "apr 1979",
+      "note": "Curtis la scrisse pensando a una ragazza epilettica che cercava di aiutare a trovare lavoro, nel suo impiego a Macclesfield; un giorno smise di presentarsi, e lui scoprì più tardi che era morta. Il basso di Hook suona la melodia, e Hannett registrò ogni tamburo separatamente per un suono freddo e preciso.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Shadowplay",
+      "time": "3:54",
+      "recorded": "apr 1979",
+      "note": "La prima esibizione televisiva della band, su Granada nel settembre 1978. Il testo di Curtis dipinge una città vuota di notte, alla maniera di J.G. Ballard. I Killers la reinterpretarono per il film Control del 2007.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Wilderness",
+      "time": "2:38",
+      "recorded": "apr 1979",
+      "note": "Quella che si ferma e riparte. Morris aveva un tamburo in più del necessario, e costruì il ritmo proprio attorno a quello. Curtis prese spunto da un film degli anni Sessanta su marinai naufragati nel Mar dei Sargassi.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Interzone",
+      "time": "2:16",
+      "recorded": "apr 1979",
+      "note": "Canta Peter Hook, con Curtis che risponde sull'altro canale stereo, sul modello di The Murder Mystery dei Velvet Underground. Il riff viene da un vecchio tentativo della band di suonare Keep On Keepin' On, brano soul di Nolan Porter, e il titolo è una parola di William Burroughs.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "I Remember Nothing",
+      "time": "5:53",
+      "recorded": "apr 1979",
+      "note": "La traccia più lunga e il finale più freddo. Sumner suona un sintetizzatore che aveva montato da un kit, il manager Rob Gretton rompe bottiglie e Morris spara con una pistola finta. Si spegne quasi nel nulla.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Nel frattempo…",
+  "world": [
+    {
+      "when": "4 maggio",
+      "what": "Margaret Thatcher diventa Primo ministro del Regno Unito, poche settimane dopo la fine delle registrazioni."
+    },
+    {
+      "when": "7–10 giugno",
+      "what": "I cittadini di nove Paesi votano alle prime elezioni dirette del Parlamento europeo."
+    },
+    {
+      "when": "1 luglio",
+      "what": "Sony mette in vendita il Walkman in Giappone, e la musica finisce in tasca a tutti."
+    },
+    {
+      "when": "11 luglio",
+      "what": "La stazione spaziale Skylab ricade sulla Terra, spargendo detriti sull'Australia Occidentale."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "London Calling",
+      "artist": "The Clash"
+    },
+    {
+      "title": "The Wall",
+      "artist": "Pink Floyd"
+    },
+    {
+      "title": "Fear of Music",
+      "artist": "Talking Heads"
+    },
+    {
+      "title": "Entertainment!",
+      "artist": "Gang of Four"
+    }
+  ],
+  "release": [
+    {
+      "label": "Uscita",
+      "value": "15 giugno 1979 (Regno Unito)"
+    },
+    {
+      "label": "Etichetta",
+      "value": "Factory"
+    },
+    {
+      "label": "Catalogo",
+      "value": "FACT 10"
+    },
+    {
+      "label": "Produttore",
+      "value": "Martin Hannett"
+    },
+    {
+      "label": "Studio",
+      "value": "Strawberry Studios, Stockport"
+    },
+    {
+      "label": "Singoli",
+      "value": "Nessuno. Transmission uscì separatamente più avanti nel 1979"
+    },
+    {
+      "label": "Classifica",
+      "value": "UK 71 (agosto 1980) · UK 5 (ristampa 2019) · UK Indie 1"
+    }
+  ],
+  "trivia": [
+    "La copertina mostra gli impulsi radio della pulsar CP 1919, impilati uno sopra l'altro. Bernard Sumner trovò il grafico nella Cambridge Encyclopaedia of Astronomy; lo aveva disegnato Harold Craft per la sua tesi del 1970 all'osservatorio di Arecibo.",
+    "Peter Saville lo stampò bianco su nero, l'opposto di quanto chiesto dalla band, e lasciò fuori dal fronte sia il nome del gruppo sia il titolo.",
+    "I due lati si chiamano Outside e Inside invece di uno e due.",
+    "La Factory stampò 10.000 copie. Tony Wilson disse poi che l'album era costato 18.000 sterline, e la Factory divise i guadagni con la band a metà.",
+    "All'uscita non entrò in classifica. Ci arrivò solo nell'agosto 1980, dopo la morte di Ian Curtis a maggio, e la ristampa del 2019 salì al numero 5, il miglior risultato di sempre per la band.",
+    "Peter Hook disse che sembrava un disco dei Pink Floyd. Anni dopo ammise che Hannett aveva fatto un buon lavoro."
+  ],
+  "quiz": [
+    {
+      "question": "Cosa mostra l'immagine di copertina?",
+      "options": [
+        "Il tracciato di un sismografo",
+        "Gli impulsi radio di una pulsar",
+        "Il tracciato di un elettrocardiogramma",
+        "Le curve di livello di una montagna"
+      ],
+      "answer": 2,
+      "explanation": "I segnali della pulsar CP 1919, presi dalla Cambridge Encyclopaedia of Astronomy."
+    },
+    {
+      "question": "Chi canta la voce principale in Interzone?",
+      "options": [
+        "Ian Curtis",
+        "Bernard Sumner",
+        "Peter Hook",
+        "Stephen Morris"
+      ],
+      "answer": 3,
+      "explanation": "Canta Peter Hook, con Curtis che risponde sull'altro canale stereo."
+    },
+    {
+      "question": "Dove è stato registrato l'album?",
+      "options": [
+        "Abbey Road, Londra",
+        "Arrow Studios, Manchester",
+        "Rockfield, Galles",
+        "Strawberry Studios, Stockport"
+      ],
+      "answer": 4,
+      "explanation": "In tre fine settimana dell'aprile 1979 agli Strawberry Studios di Stockport."
+    },
+    {
+      "question": "Come si chiamano i due lati del vinile?",
+      "options": [
+        "Outside e Inside",
+        "Light e Dark",
+        "Day e Night",
+        "Up e Down"
+      ],
+      "answer": 1,
+      "explanation": "Il lato uno si chiama Outside, il lato due Inside."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Scelti per questo album.",
+  "shop": [
+    {
+      "title": "Il disco",
+      "subtitle": "L'album, nel formato che preferisci.",
+      "items": [
+        {
+          "kind": "Vinile LP",
+          "name": "Unknown Pleasures (180g vinyl)",
+          "note": "La ristampa standard in vinile nero, con la copertina di Saville.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Joy+Division+Unknown+Pleasures+vinyl+180g&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinile LP",
+          "name": "Unknown Pleasures (40th Anniversary, ruby red 180g)",
+          "note": "La tiratura limitata del 2019 in vinile rosso.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Joy+Division+Unknown+Pleasures+40th+anniversary+red+vinyl&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "2CD",
+          "name": "Unknown Pleasures (Collector's Edition)",
+          "note": "L'album più un concerto completo alla Factory di Manchester, 13 luglio 1979.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Joy+Division+Unknown+Pleasures+Collector%27s+Edition+2CD&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "CD",
+          "name": "Substance 1977–1980",
+          "note": "I singoli rimasti fuori dagli album, tra cui Transmission e Love Will Tear Us Apart.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Joy+Division+Substance+CD&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Per approfondire",
+      "subtitle": "Per quando finisce l'ultima traccia.",
+      "items": [
+        {
+          "kind": "Libro",
+          "name": "Unknown Pleasures: Inside Joy Division",
+          "note": "Il memoir di Peter Hook sulla band, divertente e senza filtri.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Peter+Hook+Unknown+Pleasures+Inside+Joy+Division&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Libro",
+          "name": "Touching from a Distance",
+          "note": "Il libro di Deborah Curtis sulla vita con Ian, da cui è nato il film Control.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Deborah+Curtis+Touching+from+a+Distance&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Libro",
+          "name": "Unknown Pleasures (33⅓)",
+          "note": "Il breve libro di Chris Ott dedicato all'album.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Chris+Ott+Unknown+Pleasures+33+1%2F3&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Film",
+          "name": "Control",
+          "note": "Il film di Anton Corbijn del 2007 su Ian Curtis, girato in bianco e nero.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Control+Anton+Corbijn+Blu-ray&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "slug": "whats-going-on",
+  "title": "What's Going On",
+  "artist": "Marvin Gaye",
+  "year": 1971,
+  "label": "Tamla",
+  "genre": "Soul",
+  "length": "35:32",
+  "publishDate": "2026-12-21T00:00:00+01:00",
+  "accent": "#5F8C8A",
+  "tagline": "Il cantante più morbido della Motown smette di cantare d'amore. In lutto per la sua partner di duetti e con in testa i racconti del fratello tornato dal Vietnam, Marvin Gaye scrive nove canzoni che scorrono l'una nell'altra come un'unica lunga conversazione su guerra, droga, povertà e un pianeta in pericolo.",
+  "cover": "/images/Marvin_Gaye_-_Whats_Going_On.jpg",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "https://music.apple.com/us/album/1538081586",
+  "amazonMusicEmbed": "",
+  "sessionsHeadline": "Il capo disse no.\nMarvin rispose: allora niente più dischi.",
+  "sessionsText": "Nel 1969 Obie Benson dei Four Tops vide la polizia scontrarsi con i manifestanti a People's Park, a Berkeley, e iniziò una canzone con l'autore Motown Al Cleveland. I Four Tops non la vollero, così Benson la portò a Marvin, che la rimodellò e la incise nel giugno 1970. Berry Gordy, suo capo e cognato, si rifiutò di pubblicarla. Marvin entrò in sciopero, l'ufficio vendite della Motown fece uscire il singolo comunque nel gennaio 1971 e la canzone schizzò in classifica. Allora Gordy chiese un album, e Marvin registrò tutto il resto in circa due settimane di marzo, guidando i Funk Brothers dal pianoforte.",
+  "sessions": [
+    {
+      "date": "1 giu–21 set",
+      "label": "1970 · Hitsville U.S.A., Detroit",
+      "tracks": "What's Going On: base ritmica nello Studio A il 1 giugno, voci nello Studio B a luglio, archi il 21 settembre"
+    },
+    {
+      "date": "17–20 mar",
+      "label": "1971 · Hitsville, Studio A",
+      "tracks": "Le basi ritmiche delle altre otto canzoni, incise in tre giorni"
+    },
+    {
+      "date": "24–30 mar",
+      "label": "1971 · Studio B (l'ex Golden World)",
+      "tracks": "Archi, fiati e voci di Marvin sovraincisi sulle nuove basi"
+    },
+    {
+      "date": "5 mag",
+      "label": "1971 · The Sound Factory, Los Angeles",
+      "tracks": "Ultime voci e sovraincisioni, poi il missaggio finale"
+    }
+  ],
+  "lineupHeadline": "Per una volta alla Motown,\nla band ebbe il suo nome in copertina.",
+  "musicians": [
+    {
+      "name": "Marvin Gaye",
+      "instrument": "Produttore, voce, pianoforte, box drum",
+      "plays": "Tutte le voci soliste e molti cori, spesso sovrapposti"
+    },
+    {
+      "name": "David Van DePitte",
+      "instrument": "Arrangiatore, direttore",
+      "plays": "Trasformò le idee di Marvin nelle partiture per archi e fiati"
+    },
+    {
+      "name": "James Jamerson",
+      "instrument": "Basso",
+      "plays": "La title track, suonata sdraiato sul pavimento dello studio"
+    },
+    {
+      "name": "Bob Babbitt",
+      "instrument": "Basso",
+      "plays": "Mercy Mercy Me e Inner City Blues"
+    },
+    {
+      "name": "Chet Forest",
+      "instrument": "Batteria",
+      "plays": "Chiamato da Marvin apposta per queste sessioni"
+    },
+    {
+      "name": "Eddie \"Bongo\" Brown",
+      "instrument": "Conga, bongo",
+      "plays": "Le percussioni a mano che scorrono sotto tutto l'album"
+    },
+    {
+      "name": "Earl DeRouen",
+      "instrument": "Conga, bongo",
+      "plays": "Ha anche firmato Right On con Marvin"
+    },
+    {
+      "name": "Jack Ashford",
+      "instrument": "Percussioni",
+      "plays": "Le percussioni dei Funk Brothers nella title track"
+    },
+    {
+      "name": "Robert White e Joe Messina",
+      "instrument": "Chitarre",
+      "plays": "Le chitarre ritmiche morbide di tutto il disco"
+    },
+    {
+      "name": "Eli Fontaine",
+      "instrument": "Sax contralto",
+      "plays": "La frase d'apertura di What's Going On"
+    },
+    {
+      "name": "Wild Bill Moore",
+      "instrument": "Sax tenore",
+      "plays": "L'assolo di Mercy Mercy Me"
+    },
+    {
+      "name": "Mel Farr e Lem Barney",
+      "instrument": "Voci della festa",
+      "plays": "Giocatori dei Detroit Lions che chiacchierano all'inizio della title track"
+    },
+    {
+      "name": "Gordon Staples",
+      "instrument": "Violino, primo violino",
+      "plays": "Guidava gli archi della Detroit Symphony Orchestra"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "What's Going On",
+      "time": "3:51",
+      "recorded": "giu–set 1970",
+      "note": "Un soldato torna a casa in un paese in guerra con se stesso e chiede a madre, padre e fratello di parlare invece di combattere. Ascolta le chiacchiere della festa all'inizio, il sax di Eli Fontaine e due Marvin che cantano insieme.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "What's Happening Brother",
+      "time": "2:57",
+      "recorded": "mar 1971",
+      "note": "Scritta con James Nyx per Frankie, il fratello di Marvin: un reduce tornato dal Vietnam che non riconosce più la sua strada, la sua musica e il suo futuro lavorativo.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Flyin' High (In the Friendly Sky)",
+      "time": "3:40",
+      "recorded": "mar 1971",
+      "note": "Una canzone sull'eroina, cantata da dentro la dipendenza. Entra senza un ritmo preciso, come lo sballo.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Save the Children",
+      "time": "4:03",
+      "recorded": "mar 1971",
+      "note": "Marvin parla e canta in dialogo con se stesso, chiedendosi chi si prenderà cura dei bambini della prossima generazione.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "God Is Love",
+      "time": "2:31",
+      "recorded": "mar 1971",
+      "note": "La canzone più breve e più piena di speranza. Marvin la scrisse con la moglie Anna Gordy Gaye, e fu il lato B del singolo What's Going On.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Mercy Mercy Me (The Ecology)",
+      "time": "3:05",
+      "recorded": "mar 1971",
+      "note": "Una delle prime grandi canzoni pop sull'ambiente: petrolio in mare, veleno nell'aria. Al basso c'è Bob Babbitt, e l'assolo finale di sax è di Wild Bill Moore.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Right On",
+      "time": "7:20",
+      "recorded": "mar 1971",
+      "note": "Sette minuti di groove latino e flauto, firmati con il percussionista Earl DeRouen. A metà rallenta e diventa una canzone d'amore.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Wholy Holy",
+      "time": "3:20",
+      "recorded": "mar 1971",
+      "note": "Un inno lento che chiede di stare uniti. Aretha Franklin la incise l'anno dopo nel suo album gospel Amazing Grace.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Inner City Blues (Make Me Wanna Holler)",
+      "time": "5:28",
+      "recorded": "mar 1971",
+      "note": "Tasse, affitto e costo della vita, sopra la linea di basso cupa di Bob Babbitt. Alla fine torna la melodia d'apertura, e il ciclo si chiude dove era cominciato.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Nel frattempo…",
+  "world": [
+    {
+      "when": "13 giugno",
+      "what": "Il New York Times inizia a pubblicare i Pentagon Papers, la storia segreta della guerra del Vietnam scritta dal governo stesso."
+    },
+    {
+      "when": "3 luglio",
+      "what": "Jim Morrison dei Doors viene trovato morto a Parigi, a 27 anni."
+    },
+    {
+      "when": "1 agosto",
+      "what": "George Harrison e Ravi Shankar organizzano il Concert for Bangladesh al Madison Square Garden, il primo grande concerto di beneficenza."
+    },
+    {
+      "when": "15 agosto",
+      "what": "Richard Nixon sgancia il dollaro dall'oro: è quello che verrà chiamato lo shock Nixon."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "Tapestry",
+      "artist": "Carole King"
+    },
+    {
+      "title": "Blue",
+      "artist": "Joni Mitchell"
+    },
+    {
+      "title": "There's a Riot Goin' On",
+      "artist": "Sly and the Family Stone"
+    },
+    {
+      "title": "Sticky Fingers",
+      "artist": "The Rolling Stones"
+    }
+  ],
+  "release": [
+    {
+      "label": "Uscita",
+      "value": "21 maggio 1971"
+    },
+    {
+      "label": "Etichetta",
+      "value": "Tamla (Motown)"
+    },
+    {
+      "label": "Catalogo",
+      "value": "TS 310 (USA) · STML 11190 (UK)"
+    },
+    {
+      "label": "Produttore",
+      "value": "Marvin Gaye"
+    },
+    {
+      "label": "Studi",
+      "value": "Hitsville U.S.A., Golden World, United Sound (Detroit) · The Sound Factory (Los Angeles)"
+    },
+    {
+      "label": "Singoli",
+      "value": "What's Going On (20 gennaio 1971) · Mercy Mercy Me (10 giugno 1971) · Inner City Blues (16 settembre 1971)"
+    },
+    {
+      "label": "Classifica",
+      "value": "USA 6 · USA Soul 1 (nove settimane)"
+    }
+  ],
+  "trivia": [
+    "È stato il primo album Motown a citare per nome i Funk Brothers, la band di studio dietro quasi tutti i successi dell'etichetta.",
+    "Jim Hendin scattò la foto di copertina nel giardino di casa di Marvin a Detroit, sotto il nevischio. Il direttore artistico Curtis McNair la scelse perché il ghiaccio gli imbiancava i capelli.",
+    "La voce raddoppiata della title track è un incidente: i tecnici fecero suonare insieme due diverse take di Marvin. A lui piacque e la tenne.",
+    "Nel 1970 Marvin si era allenato per un provino con i Detroit Lions. Due dei giocatori conosciuti lì, Mel Farr e Lem Barney, sono nella festa che apre l'album.",
+    "Nel 2020 Rolling Stone lo ha nominato il più grande album di tutti i tempi, togliendo il primo posto a Sgt. Pepper."
+  ],
+  "quiz": [
+    {
+      "question": "Quale membro dei Four Tops portò a Marvin la canzone What's Going On?",
+      "options": [
+        "Levi Stubbs",
+        "Obie Benson",
+        "Duke Fakir",
+        "Lawrence Payton"
+      ],
+      "answer": 2,
+      "explanation": "Renaldo \"Obie\" Benson la iniziò dopo aver visto la polizia scontrarsi con i manifestanti a Berkeley."
+    },
+    {
+      "question": "Di chi sono le voci che chiacchierano all'inizio dell'album?",
+      "options": [
+        "I Temptations",
+        "I fratelli di Marvin",
+        "Giocatori di football dei Detroit Lions",
+        "Impiegati della Motown"
+      ],
+      "answer": 3,
+      "explanation": "Mel Farr e Lem Barney dei Detroit Lions, amici di Marvin."
+    },
+    {
+      "question": "Chi suonò la frase di sax d'apertura, convinto di stare solo scaldandosi?",
+      "options": [
+        "Eli Fontaine",
+        "Wild Bill Moore",
+        "Junior Walker",
+        "King Curtis"
+      ],
+      "answer": 1,
+      "explanation": "Marvin disse a Eli Fontaine che anche giocherellando suonava in modo squisito, e tenne la take."
+    },
+    {
+      "question": "Dove fu scattata la foto di copertina?",
+      "options": [
+        "Nello studio Hitsville",
+        "Sul lungofiume di Detroit",
+        "Nel giardino di casa di Marvin",
+        "Su un campo da football"
+      ],
+      "answer": 3,
+      "explanation": "Jim Hendin la scattò a casa di Marvin a Detroit, sotto il nevischio."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Scelti per questo album.",
+  "shop": [
+    {
+      "title": "Il disco",
+      "subtitle": "L'album, nel formato che preferisci.",
+      "items": [
+        {
+          "kind": "Vinile 2LP",
+          "name": "What's Going On (50th Anniversary Edition, 180g 2LP)",
+          "note": "Masterizzato da Kevin Gray direttamente dai nastri originali, con un LP bonus di versioni rare e i singoli in mono.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Marvin+Gaye+What%27s+Going+On+50th+Anniversary+vinile+2LP&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinile LP",
+          "name": "What's Going On (LP)",
+          "note": "Le nove canzoni su un solo disco, nella copertina apribile con i testi.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Marvin+Gaye+What%27s+Going+On+vinile+LP&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "2CD",
+          "name": "What's Going On (Deluxe Edition)",
+          "note": "Aggiunge il missaggio originale di Detroit e il concerto di Marvin al Kennedy Center del 1972.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Marvin+Gaye+What%27s+Going+On+Deluxe+Edition+CD&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Per approfondire",
+      "subtitle": "Per quando finisce l'ultima traccia.",
+      "items": [
+        {
+          "kind": "Libro",
+          "name": "What's Going On: Marvin Gaye and the Last Days of the Motown Sound",
+          "note": "Il racconto dettagliato di Ben Edmonds su come nacque l'album (in inglese).",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Ben+Edmonds+What%27s+Going+On+Marvin+Gaye+Last+Days+of+the+Motown+Sound&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Libro",
+          "name": "Divided Soul: The Life of Marvin Gaye",
+          "note": "La biografia di David Ritz, nata da lunghe conversazioni con Marvin (in inglese).",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Divided+Soul+The+Life+of+Marvin+Gaye+David+Ritz&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Libro",
+          "name": "Mercy, Mercy Me: The Art, Loves and Demons of Marvin Gaye",
+          "note": "Michael Eric Dyson sulla musica di Marvin e sulle sue contraddizioni (in inglese).",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Mercy+Mercy+Me+Art+Loves+Demons+Marvin+Gaye+Dyson&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Film",
+          "name": "Standing in the Shadows of Motown",
+          "note": "Il documentario del 2002 sui Funk Brothers, la band di questo disco.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Standing+in+the+Shadows+of+Motown+DVD&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

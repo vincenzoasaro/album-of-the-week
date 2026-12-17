@@ -1,0 +1,396 @@
+{
+  "slug": "horses",
+  "title": "Horses",
+  "artist": "Patti Smith",
+  "year": 1975,
+  "label": "Arista",
+  "genre": "Art punk",
+  "length": "43:10",
+  "publishDate": "2026-12-21T00:00:00+01:00",
+  "accent": "#CFC6B8",
+  "tagline": "Una poetessa ventottenne del New Jersey entra nel vecchio studio di Jimi Hendrix con una band da garage e una pila di quaderni. Rifiuta gli archi, tiene testa al produttore e alla casa discografica, e fa un disco rock che suona come un reading di poesia che prende fuoco.",
+  "cover": "",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "",
+  "amazonMusicEmbed": "",
+  "sessionsHeadline": "Prima le poesie.\nPoi è arrivata la band.",
+  "sessionsText": "Patti Smith leggeva poesie a New York da anni, prima da sola e poi con la chitarra di Lenny Kaye alle spalle. Suonando la sera al CBGB, i reading diventarono pian piano canzoni e il duo diventò una band. Dopo una lunga serie di concerti lì nel 1975, Clive Davis la mise sotto contratto con la sua nuova etichetta, Arista. Come produttore scelse John Cale dei Velvet Underground. Lui trovò i loro strumenti così malandati che ne comprò di nuovi, voleva un disco curato e arrangiato e propose gli archi. Patti voleva l'esatto contrario: tutto dal vivo, grezzo e spontaneo. Litigarono per tre settimane, e l'album è ciò che è sopravvissuto alla lite.",
+  "sessions": [
+    {
+      "date": "5 giu",
+      "label": "1974 · Electric Lady, New York",
+      "tracks": "Hey Joe / Piss Factory, un primo singolo per una piccola etichetta, pagato da Robert Mapplethorpe"
+    },
+    {
+      "date": "Primavera",
+      "label": "1975 · CBGB, Bowery",
+      "tracks": "Una lunga serie di serate insieme ai Television; Jay Dee Daugherty arriva alla batteria e le canzoni prendono forma sul palco"
+    },
+    {
+      "date": "2 set",
+      "label": "1975 · Electric Lady, New York",
+      "tracks": "Prima sessione con John Cale. Strumenti nuovi, vecchie discussioni"
+    },
+    {
+      "date": "18 set",
+      "label": "1975 · Electric Lady, New York",
+      "tracks": "Ultima sessione: Elegie per Hendrix nell'anniversario della sua morte, poi una scazzottata tra due chitarristi ospiti"
+    }
+  ],
+  "lineupHeadline": "Cinque amici.\nDue ospiti. Un produttore.",
+  "musicians": [
+    {
+      "name": "Patti Smith",
+      "instrument": "Voce, testi",
+      "plays": "Ogni parola, molte improvvisate al microfono"
+    },
+    {
+      "name": "Lenny Kaye",
+      "instrument": "Chitarra solista",
+      "plays": "Il suo primo compagno di strada, presente fin dai primi reading"
+    },
+    {
+      "name": "Ivan Král",
+      "instrument": "Chitarra, basso",
+      "plays": "Coautore di Birdland e Kimberly"
+    },
+    {
+      "name": "Richard Sohl",
+      "instrument": "Pianoforte",
+      "plays": "Il pianoforte che apre Gloria e Free Money"
+    },
+    {
+      "name": "Jay Dee Daugherty",
+      "instrument": "Batteria",
+      "plays": "Entrato nel 1975, pochi mesi prima delle sessioni"
+    },
+    {
+      "name": "Tom Verlaine",
+      "instrument": "Chitarra",
+      "plays": "Break It Up, che ha scritto con lei"
+    },
+    {
+      "name": "Allen Lanier",
+      "instrument": "Chitarra",
+      "plays": "Elegie; è anche lui ad aver regalato a Patti la spilla a forma di cavallo che porta in copertina"
+    },
+    {
+      "name": "John Cale",
+      "instrument": "Produttore",
+      "plays": "Ex Velvet Underground, e per tre settimane avversario di Patti"
+    },
+    {
+      "name": "Bernie Kirsh",
+      "instrument": "Tecnico del suono",
+      "plays": "Al banco di regia degli Electric Lady"
+    },
+    {
+      "name": "Robert Mapplethorpe",
+      "instrument": "Fotografia",
+      "plays": "La copertina, scattata in luce naturale in circa dodici fotogrammi"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "Gloria (In Excelsis Deo / Gloria)",
+      "time": "5:54",
+      "recorded": "set 1975",
+      "note": "Si apre con il pianoforte solo di Richard Sohl e un verso di Oath, una poesia di Patti in cui rifiuta che qualcun altro paghi per i suoi peccati. Poi diventa piano piano la canzone garage-rock del 1964 dei Them di Van Morrison, e tutta la band esplode.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Redondo Beach",
+      "time": "3:24",
+      "recorded": "set 1975",
+      "note": "Un dondolio reggae leggero sopra una storia cupa: una donna trovata annegata sulla spiaggia dopo un litigio con la voce narrante. Patti la scrisse dopo una brutta lite con la sorella Linda.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Birdland",
+      "time": "9:16",
+      "recorded": "set 1975",
+      "note": "Nove minuti costruiti intorno a una poesia recitata, con la band che segue la sua voce ovunque vada. Nasce dal libro di memorie di Peter Reich sul padre, Wilhelm Reich: un ragazzo lascia il funerale e immagina lo spirito del padre che torna a prenderlo su un'astronave.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Free Money",
+      "time": "3:47",
+      "recorded": "set 1975",
+      "note": "La madre sveglia di notte che sogna di vincere alla lotteria, in una casa povera del New Jersey. Comincia come una ballata dolce al pianoforte e accelera finché non corre a perdifiato.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Kimberly",
+      "time": "4:26",
+      "recorded": "set 1975",
+      "note": "Scritta per la sorella minore Kimberly, ricordando quando la teneva in braccio da neonata mentre fuori cadevano i fulmini. Anni dopo gli Smiths ne presero in prestito la melodia per The Hand That Rocks the Cradle.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Break It Up",
+      "time": "4:05",
+      "recorded": "set 1975",
+      "note": "Patti era stata sulla tomba di Jim Morrison a Parigi e poi lo aveva sognato liberarsi da una lastra di marmo con le ali. Tom Verlaine dei Television l'ha scritta con lei e suona la chitarra tagliente.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Land (Horses / Land of a Thousand Dances / La Mer(de))",
+      "time": "9:36",
+      "recorded": "set 1975",
+      "note": "Una suite in tre parti. Un ragazzo di nome Johnny, preso da Ragazzi selvaggi di William Burroughs, viene aggredito in un corridoio; poi la band si getta nel successo soul del 1962 Land of a Thousand Dances; infine lei va alla deriva verso il mare, con un gioco di parole sul francese mer e qualcosa di molto più volgare.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Elegie",
+      "time": "2:42",
+      "recorded": "18 set 1975",
+      "note": "Un requiem per Jimi Hendrix, registrato agli Electric Lady, lo studio che lui stesso aveva costruito, nel quinto anniversario della sua morte. Patti la dedicava anche a Jim Morrison, Brian Jones e Janis Joplin. Alla chitarra c'è Allen Lanier dei Blue Öyster Cult.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Nel frattempo…",
+  "world": [
+    {
+      "when": "30 aprile",
+      "what": "I carri armati nordvietnamiti entrano a Saigon e gli ultimi americani lasciano l'ambasciata in elicottero dal tetto."
+    },
+    {
+      "when": "11 ottobre",
+      "what": "Va in onda per la prima volta Saturday Night Live, da New York, a pochi isolati dal mondo di Patti."
+    },
+    {
+      "when": "2 novembre",
+      "what": "Pier Paolo Pasolini, poeta e regista, viene trovato assassinato sulla spiaggia di Ostia."
+    },
+    {
+      "when": "20 novembre",
+      "what": "Dieci giorni dopo l'uscita di questo album muore a Madrid Francisco Franco, e finiscono quasi quarant'anni di dittatura in Spagna."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "Born to Run",
+      "artist": "Bruce Springsteen"
+    },
+    {
+      "title": "Wish You Were Here",
+      "artist": "Pink Floyd"
+    },
+    {
+      "title": "A Night at the Opera",
+      "artist": "Queen"
+    },
+    {
+      "title": "Physical Graffiti",
+      "artist": "Led Zeppelin"
+    }
+  ],
+  "release": [
+    {
+      "label": "Uscita",
+      "value": "10 novembre 1975"
+    },
+    {
+      "label": "Etichetta",
+      "value": "Arista"
+    },
+    {
+      "label": "Catalogo",
+      "value": "AL 4066"
+    },
+    {
+      "label": "Produttore",
+      "value": "John Cale"
+    },
+    {
+      "label": "Studio",
+      "value": "Electric Lady Studios, New York"
+    },
+    {
+      "label": "Singolo",
+      "value": "Gloria / My Generation (dal vivo) (aprile 1976)"
+    },
+    {
+      "label": "Classifica",
+      "value": "USA 47"
+    }
+  ],
+  "trivia": [
+    "Patti voleva che l'album uscisse il 20 ottobre, compleanno di Arthur Rimbaud. Una carenza di vinile lo fece slittare al 10 novembre, anniversario della morte del poeta: una coincidenza che lei definì magica.",
+    "La copertina fu scattata da Robert Mapplethorpe nell'attico di Greenwich Village del suo compagno Sam Wagstaff, con la luce del tardo pomeriggio. Patti indossava una camicia bianca presa in un negozio dell'Esercito della Salvezza sulla Bowery. Arista voleva ritoccarla; lei disse di no, e Clive Davis le diede ragione.",
+    "John Cale voleva gli archi nel disco. Patti si rifiutò categoricamente, e in un'intervista del 1976 disse di aver ingaggiato l'uomo sbagliato. Cale in seguito descrisse il loro incontro come una forza inarrestabile contro un oggetto inamovibile.",
+    "Uscì circa cinque mesi prima del primo album dei Ramones, ed è spesso considerato il primo disco punk pubblicato da una grande casa discografica.",
+    "Nel 2009 è entrato nel National Recording Registry degli Stati Uniti e nel 2021 nella Grammy Hall of Fame. Nel 2020 Rolling Stone lo ha messo al numero 26 dei 500 album più grandi di sempre."
+  ],
+  "quiz": [
+    {
+      "question": "Chi ha scattato la foto di copertina?",
+      "options": [
+        "Robert Mapplethorpe",
+        "Annie Leibovitz",
+        "Andy Warhol",
+        "Lynn Goldsmith"
+      ],
+      "answer": 1,
+      "explanation": "Robert Mapplethorpe, l'amico più caro di Patti, la scattò in circa dodici fotogrammi."
+    },
+    {
+      "question": "Quale ex membro dei Velvet Underground ha prodotto l'album?",
+      "options": [
+        "Lou Reed",
+        "Sterling Morrison",
+        "John Cale",
+        "Doug Yule"
+      ],
+      "answer": 3,
+      "explanation": "Lo produsse John Cale, che litigò con Patti per quasi tutte le sessioni."
+    },
+    {
+      "question": "Elegie è stata registrata nell'anniversario della morte di chi?",
+      "options": [
+        "Jim Morrison",
+        "Janis Joplin",
+        "Brian Jones",
+        "Jimi Hendrix"
+      ],
+      "answer": 4,
+      "explanation": "Jimi Hendrix morì il 18 settembre 1970, ed Elegie fu registrata cinque anni dopo, quel giorno esatto, nello studio che lui aveva costruito."
+    },
+    {
+      "question": "Patti voleva far uscire l'album nel giorno del compleanno di quale poeta?",
+      "options": [
+        "Charles Baudelaire",
+        "Arthur Rimbaud",
+        "William Blake",
+        "Paul Verlaine"
+      ],
+      "answer": 2,
+      "explanation": "Il compleanno di Rimbaud saltò, e l'album uscì invece nell'anniversario della sua morte."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Scelti per questo album.",
+  "shop": [
+    {
+      "title": "Il disco",
+      "subtitle": "L'album, nel formato che preferisci.",
+      "items": [
+        {
+          "kind": "Vinile LP",
+          "name": "Horses (LP)",
+          "note": "Le otto canzoni originali, con la foto di Mapplethorpe a grandezza piena.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Patti+Smith+Horses+vinile&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinile 2LP",
+          "name": "Horses (50th Anniversary)",
+          "note": "L'edizione del 2025, rimasterizzata dai nastri originali, con outtake e i provini del 1975 per la RCA.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Patti+Smith+Horses+50th+Anniversary+vinile&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "2CD",
+          "name": "Horses (50th Anniversary)",
+          "note": "Lo stesso cofanetto dell'anniversario su CD, con gli inediti Snowball e We Three.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Patti+Smith+Horses+50th+Anniversary+CD&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "2CD",
+          "name": "Horses (Legacy Edition)",
+          "note": "L'album più l'intera esecuzione dal vivo alla Royal Festival Hall di Londra nel 2005.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Patti+Smith+Horses+Legacy+Edition+2CD&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Per approfondire",
+      "subtitle": "Per quando finisce l'ultima traccia.",
+      "items": [
+        {
+          "kind": "Libro",
+          "name": "Just Kids",
+          "note": "Il memoir di Patti, vincitore del National Book Award, sugli anni a New York con Robert Mapplethorpe, fino allo scatto di questa copertina.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Patti+Smith+Just+Kids&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Libro",
+          "name": "Bread of Angels",
+          "note": "Il suo memoir del 2025, dall'infanzia povera nel New Jersey al palco e oltre.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Patti+Smith+Bread+of+Angels&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Libro",
+          "name": "Horses (33⅓)",
+          "note": "Il libro breve di Philip Shaw sull'album, canzone per canzone (in inglese).",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Philip+Shaw+Horses+33+1/3&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Film",
+          "name": "Patti Smith: Dream of Life",
+          "note": "Il documentario di Steven Sebring del 2008, girato in più di dieci anni.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.it/s?k=Patti+Smith+Dream+of+Life+DVD&tag=httpwwwvinc05-21",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

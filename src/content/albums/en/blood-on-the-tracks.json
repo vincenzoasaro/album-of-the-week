@@ -9,7 +9,7 @@
   "publishDate": "2026-12-21T00:00:00+01:00",
   "accent": "#B0553A",
   "tagline": "A 33-year-old songwriter whose marriage is coming apart fills small notebooks on a Minnesota farm with songs that jump back and forth in time. He records them almost alone in New York, then, a few weeks before release, remakes half the album in Minneapolis with local players his brother found.",
-  "cover": "/images/Blood_on_the_Tracks_Bob_Dylan.jpg",
+  "cover": "/images/Bob_Dylan_-_Blood_on_the_Tracks.jpg",
   "introAudio": "",
   "introLength": "",
   "spotifyAlbumId": "",
@@ -337,7 +337,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "Blood on the Tracks Custom",
+      "image": "/images/blood-on-the-tracks-card-en.png"
+    },
+    {
+      "label": "Tangled Up in Blue Custom",
+      "image": "/images/blood-on-the-tracks-tangled-card-en.png"
+    }
+  ],
   "shopIntro": "Picked for this album.",
   "shop": [
     {

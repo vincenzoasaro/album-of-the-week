@@ -1,0 +1,411 @@
+{
+  "slug": "whats-going-on",
+  "title": "What's Going On",
+  "artist": "Marvin Gaye",
+  "year": 1971,
+  "label": "Tamla",
+  "genre": "Soul",
+  "length": "35:32",
+  "publishDate": "2026-12-21T00:00:00+01:00",
+  "accent": "#5F8C8A",
+  "tagline": "Motown's smoothest love-song singer stops singing about love. Grieving his duet partner and listening to his brother's stories from Vietnam, Marvin Gaye makes nine songs that run into each other like one long conversation about war, drugs, poverty and a planet in trouble.",
+  "cover": "/images/Marvin_Gaye_-_Whats_Going_On.jpg",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "https://music.apple.com/us/album/1538081586",
+  "amazonMusicEmbed": "",
+  "sessionsHeadline": "The boss said no.\nMarvin said: then no more records.",
+  "sessionsText": "In 1969 Obie Benson of the Four Tops saw police clash with protesters at People's Park in Berkeley and started a song with Motown writer Al Cleveland. The Four Tops passed on it, so Benson brought it to Marvin, who reshaped it and cut it in June 1970. Berry Gordy, his boss and brother-in-law, refused to release it. Marvin went on strike, Motown's sales team put the single out anyway in January 1971, and it shot up the charts. Gordy then asked for an album, and Marvin made the rest of it in about two weeks of March, leading the Funk Brothers from the piano.",
+  "sessions": [
+    {
+      "date": "1 Jun–21 Sep",
+      "label": "1970 · Hitsville U.S.A., Detroit",
+      "tracks": "What's Going On: rhythm track in Studio A on 1 June, vocals in Studio B in July, strings on 21 September"
+    },
+    {
+      "date": "17–20 Mar",
+      "label": "1971 · Hitsville Studio A",
+      "tracks": "Rhythm tracks for the other eight songs, cut in three days"
+    },
+    {
+      "date": "24–30 Mar",
+      "label": "1971 · Studio B (the old Golden World)",
+      "tracks": "Strings, horns and Marvin's vocals layered over the new tracks"
+    },
+    {
+      "date": "5 May",
+      "label": "1971 · The Sound Factory, Los Angeles",
+      "tracks": "Last vocals and instrument overdubs, then the final mix"
+    }
+  ],
+  "lineupHeadline": "For once at Motown,\nthe band got its name on the sleeve.",
+  "musicians": [
+    {
+      "name": "Marvin Gaye",
+      "instrument": "Producer, vocals, piano, box drum",
+      "plays": "Every lead and many of the backing voices, often layered over each other"
+    },
+    {
+      "name": "David Van DePitte",
+      "instrument": "Arranger, conductor",
+      "plays": "Turned Marvin's ideas into the string and horn charts"
+    },
+    {
+      "name": "James Jamerson",
+      "instrument": "Bass",
+      "plays": "The title track, played lying on the studio floor"
+    },
+    {
+      "name": "Bob Babbitt",
+      "instrument": "Bass",
+      "plays": "Mercy Mercy Me and Inner City Blues"
+    },
+    {
+      "name": "Chet Forest",
+      "instrument": "Drums",
+      "plays": "Brought in by Marvin for the sessions"
+    },
+    {
+      "name": "Eddie \"Bongo\" Brown",
+      "instrument": "Congas, bongos",
+      "plays": "The hand drums that run under the whole album"
+    },
+    {
+      "name": "Earl DeRouen",
+      "instrument": "Congas, bongos",
+      "plays": "Also co-wrote Right On"
+    },
+    {
+      "name": "Jack Ashford",
+      "instrument": "Percussion",
+      "plays": "Funk Brothers percussion on the title track"
+    },
+    {
+      "name": "Robert White & Joe Messina",
+      "instrument": "Guitars",
+      "plays": "The soft rhythm guitars throughout"
+    },
+    {
+      "name": "Eli Fontaine",
+      "instrument": "Alto saxophone",
+      "plays": "The opening line of What's Going On"
+    },
+    {
+      "name": "Wild Bill Moore",
+      "instrument": "Tenor saxophone",
+      "plays": "The solo on Mercy Mercy Me"
+    },
+    {
+      "name": "Mel Farr & Lem Barney",
+      "instrument": "Party voices",
+      "plays": "Detroit Lions players chatting at the start of the title track"
+    },
+    {
+      "name": "Gordon Staples",
+      "instrument": "Violin, concertmaster",
+      "plays": "Led the Detroit Symphony Orchestra strings"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "What's Going On",
+      "time": "3:51",
+      "recorded": "Jun–Sep 1970",
+      "note": "A soldier comes home to a country at war with itself and asks his mother, his father and his brother to talk instead of fight. Listen for the party chatter at the start, Eli Fontaine's sax and two Marvins singing at once.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "What's Happening Brother",
+      "time": "2:57",
+      "recorded": "Mar 1971",
+      "note": "Written with James Nyx for Marvin's brother Frankie: a veteran back from Vietnam who no longer recognises his own street, his music or his job prospects.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Flyin' High (In the Friendly Sky)",
+      "time": "3:40",
+      "recorded": "Mar 1971",
+      "note": "A song about heroin, sung from inside the habit. It drifts in with no clear beat, the way the high does.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Save the Children",
+      "time": "4:03",
+      "recorded": "Mar 1971",
+      "note": "Marvin talks and sings in conversation with himself, asking who will look after the children of the next generation.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "God Is Love",
+      "time": "2:31",
+      "recorded": "Mar 1971",
+      "note": "The shortest song here and the most hopeful. Marvin wrote it with his wife Anna Gordy Gaye, and it was the B-side of the What's Going On single.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Mercy Mercy Me (The Ecology)",
+      "time": "3:05",
+      "recorded": "Mar 1971",
+      "note": "One of the first big pop songs about the environment: oil in the sea, poison in the air. Bob Babbitt plays bass and Wild Bill Moore takes the closing sax solo.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Right On",
+      "time": "7:20",
+      "recorded": "Mar 1971",
+      "note": "Seven minutes of Latin groove and flute, co-written with percussionist Earl DeRouen. Halfway through it slows into a love song.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Wholy Holy",
+      "time": "3:20",
+      "recorded": "Mar 1971",
+      "note": "A slow hymn asking people to come together. Aretha Franklin recorded it the next year on her gospel album Amazing Grace.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Inner City Blues (Make Me Wanna Holler)",
+      "time": "5:28",
+      "recorded": "Mar 1971",
+      "note": "Taxes, rent and the cost of living, over Bob Babbitt's dark bass line. At the end the opening melody returns, and the cycle closes where it began.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Meanwhile…",
+  "world": [
+    {
+      "when": "13 June",
+      "what": "The New York Times starts publishing the Pentagon Papers, the secret government history of the Vietnam War."
+    },
+    {
+      "when": "3 July",
+      "what": "Jim Morrison of the Doors is found dead in Paris, aged 27."
+    },
+    {
+      "when": "1 August",
+      "what": "George Harrison and Ravi Shankar stage the Concert for Bangladesh at Madison Square Garden, the first big benefit concert."
+    },
+    {
+      "when": "15 August",
+      "what": "Richard Nixon ends the link between the dollar and gold, the move later called the Nixon shock."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "Tapestry",
+      "artist": "Carole King"
+    },
+    {
+      "title": "Blue",
+      "artist": "Joni Mitchell"
+    },
+    {
+      "title": "There's a Riot Goin' On",
+      "artist": "Sly and the Family Stone"
+    },
+    {
+      "title": "Sticky Fingers",
+      "artist": "The Rolling Stones"
+    }
+  ],
+  "release": [
+    {
+      "label": "Released",
+      "value": "21 May 1971"
+    },
+    {
+      "label": "Label",
+      "value": "Tamla (Motown)"
+    },
+    {
+      "label": "Catalogue",
+      "value": "TS 310 (US) · STML 11190 (UK)"
+    },
+    {
+      "label": "Producer",
+      "value": "Marvin Gaye"
+    },
+    {
+      "label": "Studios",
+      "value": "Hitsville U.S.A., Golden World, United Sound (Detroit) · The Sound Factory (Los Angeles)"
+    },
+    {
+      "label": "Singles",
+      "value": "What's Going On (20 January 1971) · Mercy Mercy Me (10 June 1971) · Inner City Blues (16 September 1971)"
+    },
+    {
+      "label": "Chart peak",
+      "value": "US 6 · US Soul 1 (nine weeks)"
+    }
+  ],
+  "trivia": [
+    "It was the first Motown album to name the Funk Brothers, the studio band behind nearly all of the label's hits.",
+    "Jim Hendin shot the cover in Marvin's back garden in Detroit while it was sleeting. Art director Curtis McNair liked how the ice turned his hair white.",
+    "The doubled voice on the title track was an accident: engineers played two of Marvin's lead takes at once. He loved it and kept it.",
+    "In 1970 Marvin had trained for a tryout with the Detroit Lions. Two of the players he met there, Mel Farr and Lem Barney, are in the party at the start of the album.",
+    "In 2020 Rolling Stone named it the greatest album of all time, taking the top spot from Sgt. Pepper."
+  ],
+  "quiz": [
+    {
+      "question": "Which member of the Four Tops brought Marvin the song What's Going On?",
+      "options": [
+        "Levi Stubbs",
+        "Obie Benson",
+        "Duke Fakir",
+        "Lawrence Payton"
+      ],
+      "answer": 2,
+      "explanation": "Renaldo \"Obie\" Benson started it after seeing police clash with protesters in Berkeley."
+    },
+    {
+      "question": "Who are the chatting voices at the start of the album?",
+      "options": [
+        "The Temptations",
+        "Marvin's brothers",
+        "Detroit Lions football players",
+        "Motown office staff"
+      ],
+      "answer": 3,
+      "explanation": "Mel Farr and Lem Barney of the Detroit Lions, friends of Marvin's."
+    },
+    {
+      "question": "Who played the opening saxophone line, thinking he was only warming up?",
+      "options": [
+        "Eli Fontaine",
+        "Wild Bill Moore",
+        "Junior Walker",
+        "King Curtis"
+      ],
+      "answer": 1,
+      "explanation": "Marvin told Eli Fontaine that he goofed off exquisitely, and kept the take."
+    },
+    {
+      "question": "Where was the cover photo taken?",
+      "options": [
+        "In the Hitsville studio",
+        "On the Detroit riverfront",
+        "In Marvin's back garden",
+        "On a football field"
+      ],
+      "answer": 3,
+      "explanation": "Jim Hendin shot it at Marvin's home in Detroit, in the sleet."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Picked for this album.",
+  "shop": [
+    {
+      "title": "Own the record",
+      "subtitle": "The album itself, in the format you play.",
+      "items": [
+        {
+          "kind": "Vinyl 2LP",
+          "name": "What's Going On (50th Anniversary Edition, 180g 2LP)",
+          "note": "Cut by Kevin Gray straight from the original tapes, with a bonus LP of rare versions and the mono singles.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Marvin+Gaye+What%27s+Going+On+50th+Anniversary+vinyl+2LP&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinyl LP",
+          "name": "What's Going On (LP)",
+          "note": "The nine songs on a single record, in the gatefold sleeve with the lyrics.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Marvin+Gaye+What%27s+Going+On+vinyl+LP&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "2CD",
+          "name": "What's Going On (Deluxe Edition)",
+          "note": "Adds the original Detroit mix and Marvin's 1972 concert at the Kennedy Center.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Marvin+Gaye+What%27s+Going+On+Deluxe+Edition+CD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Go deeper",
+      "subtitle": "For after the last track.",
+      "items": [
+        {
+          "kind": "Book",
+          "name": "What's Going On: Marvin Gaye and the Last Days of the Motown Sound",
+          "note": "Ben Edmonds' close account of how the album was made.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Ben+Edmonds+What%27s+Going+On+Marvin+Gaye+Last+Days+of+the+Motown+Sound&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Divided Soul: The Life of Marvin Gaye",
+          "note": "David Ritz's biography, built on long talks with Marvin himself.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Divided+Soul+The+Life+of+Marvin+Gaye+David+Ritz&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Mercy, Mercy Me: The Art, Loves and Demons of Marvin Gaye",
+          "note": "Michael Eric Dyson on Marvin's music and his contradictions.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Mercy+Mercy+Me+Art+Loves+Demons+Marvin+Gaye+Dyson&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Film",
+          "name": "Standing in the Shadows of Motown",
+          "note": "The 2002 documentary about the Funk Brothers, the band on this record.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Standing+in+the+Shadows+of+Motown+DVD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

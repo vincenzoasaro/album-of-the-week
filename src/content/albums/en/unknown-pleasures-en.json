@@ -1,0 +1,407 @@
+{
+  "slug": "unknown-pleasures",
+  "title": "Unknown Pleasures",
+  "artist": "Joy Division",
+  "year": 1979,
+  "label": "Factory",
+  "genre": "Post-punk",
+  "length": "39:24",
+  "publishDate": "2026-12-21T00:00:00+01:00",
+  "accent": "#D8D3C4",
+  "tagline": "Four young men from Salford and Macclesfield spend three weekends in a Stockport studio with a producer who hears space where they hear noise. Martin Hannett strips their live fury down to echoes and silence, and the band hate it. Nearly half a century later, it still sounds like the future.",
+  "cover": "/images/Joy_Division_-_Unknown_Pleasures.jpg",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "https://music.apple.com/album/1476702180",
+  "amazonMusicEmbed": "",
+  "sessionsHeadline": "Three weekends in Stockport.\nOne producer chasing silence.",
+  "sessionsText": "Joy Division were a loud, fast live band. Their first attempt at an album, for RCA in 1978, was ruined in their eyes by synthesisers added behind their backs, and they bought the tapes back. When Tony Wilson's new Factory label offered to pay for a record, producer Martin Hannett took them to Strawberry Studios in Stockport. He recorded every drum on its own, ran the sounds through digital delays and tape echo, and added breaking glass, a studio lift and backwards guitar. Hook and Sumner thought he had turned their songs into something dark and slow. Morris and Curtis loved it.",
+  "sessions": [
+    {
+      "date": "May",
+      "label": "1978 · Arrow Studios, Manchester",
+      "tracks": "An album for RCA, shelved after the band objected to synths added in the mix; they bought the tapes back"
+    },
+    {
+      "date": "Jan",
+      "label": "1979 · BBC, London",
+      "tracks": "John Peel session: Exercise One · Insight · She's Lost Control · Transmission"
+    },
+    {
+      "date": "1–17 Apr",
+      "label": "1979 · Strawberry Studios, Stockport",
+      "tracks": "All ten songs recorded and mixed over three weekends, plus outtakes later released on Still"
+    },
+    {
+      "date": "15 Jun",
+      "label": "1979 · Factory Records",
+      "tracks": "10,000 copies pressed as FACT 10, the label's first album"
+    }
+  ],
+  "lineupHeadline": "Four players.\nOne Martin Hannett.",
+  "musicians": [
+    {
+      "name": "Ian Curtis",
+      "instrument": "Vocals",
+      "plays": "Wrote all the lyrics; answers Hook on Interzone"
+    },
+    {
+      "name": "Bernard Sumner",
+      "instrument": "Guitar, keyboards",
+      "plays": "Guitar throughout; his home-built synth on I Remember Nothing"
+    },
+    {
+      "name": "Peter Hook",
+      "instrument": "Bass, vocals",
+      "plays": "Bass played high like a lead guitar; lead vocal on Interzone"
+    },
+    {
+      "name": "Stephen Morris",
+      "instrument": "Drums, percussion",
+      "plays": "Drums and drum synthesiser; a replica pistol on I Remember Nothing"
+    },
+    {
+      "name": "Martin Hannett",
+      "instrument": "Producer, effects, synthesisers",
+      "plays": "Shaped the whole sound, from the delays to the breaking glass"
+    },
+    {
+      "name": "Chris Nagle",
+      "instrument": "Engineer",
+      "plays": "At the desk at Strawberry"
+    },
+    {
+      "name": "Rob Gretton",
+      "instrument": "Manager",
+      "plays": "Smashing bottles on I Remember Nothing"
+    },
+    {
+      "name": "Peter Saville",
+      "instrument": "Sleeve design",
+      "plays": "Turned a scientific chart into the cover"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "Disorder",
+      "time": "3:36",
+      "recorded": "Apr 1979",
+      "note": "The door opens fast: Stephen Morris's drums, then Peter Hook's bass carrying the melody high up the neck. Morris says the studio was the first time he heard Ian Curtis's words clearly; before that he was sure of just one line. Live, he would collapse after playing it.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Day of the Lords",
+      "time": "4:48",
+      "recorded": "Apr 1979",
+      "note": "Slow, heavy and pinned to the wall. Morris pairs it with I Remember Nothing as the album's most icy pieces, and remembers the band getting it down in about an afternoon.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Candidate",
+      "time": "3:05",
+      "recorded": "Apr 1979",
+      "note": "Born at a soundcheck: Morris and Hook were jamming while Martin Hannett tested the drums, and he kept the tape rolling. Curtis wrote the words quickly. Morris thinks the title came from the film The Manchurian Candidate.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Insight",
+      "time": "4:30",
+      "recorded": "Apr 1979",
+      "note": "The first time you hear Morris's drum synthesiser, the 'laser' sound he got by turning its filter right up. There is no real chorus, only swings between calm and anger. Hannett had Curtis sing down a telephone line to make his voice sound far away.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "New Dawn Fades",
+      "time": "4:48",
+      "recorded": "Apr 1979",
+      "note": "The slowest song on side one, built on Bernard Sumner's guitar and Curtis at his lowest register. Hannett accidentally erased Morris's cymbals. Moby's cover later turned up in Michael Mann's film Heat.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "She's Lost Control",
+      "time": "3:56",
+      "recorded": "Apr 1979",
+      "note": "Curtis wrote it about a young woman with epilepsy he had tried to help find work through his job in Macclesfield; she stopped coming in, and he later learned she had died. Hook's bass plays the tune, and Hannett recorded each drum separately to keep the sound cold and exact.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Shadowplay",
+      "time": "3:54",
+      "recorded": "Apr 1979",
+      "note": "The band's first television performance, on Granada in September 1978. Curtis's lyric pictures an empty city at night in the style of J.G. Ballard. The Killers covered it for the 2007 film Control.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Wilderness",
+      "time": "2:38",
+      "recorded": "Apr 1979",
+      "note": "The stop-start one. Morris had one drum more than the kit needed, so he built the pattern around it. Curtis took ideas from a 1960s film about sailors marooned in the Sargasso Sea.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Interzone",
+      "time": "2:16",
+      "recorded": "Apr 1979",
+      "note": "Peter Hook sings lead, with Curtis answering on the other stereo channel, after the Velvet Underground's The Murder Mystery. The riff comes from the band's earlier attempt at Nolan Porter's soul song Keep On Keepin' On, and the title is William Burroughs's word.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "I Remember Nothing",
+      "time": "5:53",
+      "recorded": "Apr 1979",
+      "note": "The longest track and the coldest ending. Sumner plays a synthesiser he built from a kit, manager Rob Gretton smashes bottles, and Morris fires a replica pistol. It fades out on almost nothing.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Meanwhile…",
+  "world": [
+    {
+      "when": "4 May",
+      "what": "Margaret Thatcher becomes Prime Minister of the United Kingdom, a few weeks after the sessions end."
+    },
+    {
+      "when": "7–10 June",
+      "what": "Citizens of nine countries vote in the first direct elections to the European Parliament."
+    },
+    {
+      "when": "1 July",
+      "what": "Sony puts the Walkman on sale in Japan, and music goes into everyone's pocket."
+    },
+    {
+      "when": "11 July",
+      "what": "The Skylab space station falls back to Earth, scattering debris over Western Australia."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "London Calling",
+      "artist": "The Clash"
+    },
+    {
+      "title": "The Wall",
+      "artist": "Pink Floyd"
+    },
+    {
+      "title": "Fear of Music",
+      "artist": "Talking Heads"
+    },
+    {
+      "title": "Entertainment!",
+      "artist": "Gang of Four"
+    }
+  ],
+  "release": [
+    {
+      "label": "Released",
+      "value": "15 June 1979 (UK)"
+    },
+    {
+      "label": "Label",
+      "value": "Factory"
+    },
+    {
+      "label": "Catalogue",
+      "value": "FACT 10"
+    },
+    {
+      "label": "Producer",
+      "value": "Martin Hannett"
+    },
+    {
+      "label": "Studio",
+      "value": "Strawberry Studios, Stockport"
+    },
+    {
+      "label": "Singles",
+      "value": "None. Transmission came out separately later in 1979"
+    },
+    {
+      "label": "Chart peak",
+      "value": "UK 71 (August 1980) · UK 5 (2019 reissue) · UK Indie 1"
+    }
+  ],
+  "trivia": [
+    "The cover shows radio pulses from the pulsar CP 1919, stacked one above the other. Bernard Sumner found the chart in The Cambridge Encyclopaedia of Astronomy; it had been drawn by Harold Craft for his 1970 dissertation at the Arecibo Observatory.",
+    "Peter Saville printed it white on black, the opposite of what the band asked for, and left the band's name and the title off the front entirely.",
+    "The sides are labelled Outside and Inside instead of one and two.",
+    "Factory pressed 10,000 copies. Tony Wilson later said the album cost £18,000 to make, and Factory split the profits with the band fifty-fifty.",
+    "It did not chart on release. It reached the UK chart only in August 1980, after Ian Curtis's death in May, and the 2019 reissue climbed to No. 5, the band's highest ever.",
+    "Peter Hook said it sounded like Pink Floyd. Years later he admitted Hannett had done a good job."
+  ],
+  "quiz": [
+    {
+      "question": "What does the cover image show?",
+      "options": [
+        "A seismograph reading",
+        "Radio pulses from a pulsar",
+        "A heart monitor trace",
+        "Mountain contour lines"
+      ],
+      "answer": 2,
+      "explanation": "Signals from the pulsar CP 1919, taken from The Cambridge Encyclopaedia of Astronomy."
+    },
+    {
+      "question": "Who sings lead on Interzone?",
+      "options": [
+        "Ian Curtis",
+        "Bernard Sumner",
+        "Peter Hook",
+        "Stephen Morris"
+      ],
+      "answer": 3,
+      "explanation": "Peter Hook takes the lead, with Curtis answering on the other stereo channel."
+    },
+    {
+      "question": "Where was the album recorded?",
+      "options": [
+        "Abbey Road, London",
+        "Arrow Studios, Manchester",
+        "Rockfield, Wales",
+        "Strawberry Studios, Stockport"
+      ],
+      "answer": 4,
+      "explanation": "Over three weekends in April 1979 at Strawberry Studios in Stockport."
+    },
+    {
+      "question": "What are the two sides of the LP called?",
+      "options": [
+        "Outside and Inside",
+        "Light and Dark",
+        "Day and Night",
+        "Up and Down"
+      ],
+      "answer": 1,
+      "explanation": "Side one is Outside and side two is Inside."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Picked for this album.",
+  "shop": [
+    {
+      "title": "Own the record",
+      "subtitle": "The album itself, in the format you play.",
+      "items": [
+        {
+          "kind": "Vinyl LP",
+          "name": "Unknown Pleasures (180g vinyl)",
+          "note": "The standard black-vinyl reissue, with Saville's sleeve.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Joy+Division+Unknown+Pleasures+vinyl+180g&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinyl LP",
+          "name": "Unknown Pleasures (40th Anniversary, ruby red 180g)",
+          "note": "The 2019 limited pressing in red vinyl.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Joy+Division+Unknown+Pleasures+40th+anniversary+red+vinyl&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "2CD",
+          "name": "Unknown Pleasures (Collector's Edition)",
+          "note": "The album plus a full live set from The Factory, Manchester, 13 July 1979.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Joy+Division+Unknown+Pleasures+Collector%27s+Edition+2CD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "CD",
+          "name": "Substance 1977–1980",
+          "note": "The singles that stayed off the albums, Transmission and Love Will Tear Us Apart included.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Joy+Division+Substance+CD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Go deeper",
+      "subtitle": "For after the last track.",
+      "items": [
+        {
+          "kind": "Book",
+          "name": "Unknown Pleasures: Inside Joy Division",
+          "note": "Peter Hook's memoir of the band, funny and blunt.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Peter+Hook+Unknown+Pleasures+Inside+Joy+Division&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Touching from a Distance",
+          "note": "Deborah Curtis's book about life with Ian, the basis of the film Control.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Deborah+Curtis+Touching+from+a+Distance&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Unknown Pleasures (33⅓)",
+          "note": "Chris Ott's short book on the album.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Chris+Ott+Unknown+Pleasures+33+1%2F3&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Film",
+          "name": "Control",
+          "note": "Anton Corbijn's 2007 film about Ian Curtis, shot in black and white.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Control+Anton+Corbijn+Blu-ray&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "slug": "dark-side-of-the-moon",
+  "title": "The Dark Side of the Moon",
+  "artist": "Pink Floyd",
+  "year": 1973,
+  "label": "Harvest · Capitol",
+  "genre": "Progressive rock",
+  "length": "42:50",
+  "publishDate": "2026-12-21T00:00:00+01:00",
+  "accent": "#9B6BD6",
+  "tagline": "Four men in their late twenties write about the things that wear people down: time, money, conflict and madness. They played it on stage for a year before they recorded it, and in December 2026 it became the first album to spend 1,000 weeks on the American chart.",
+  "cover": "/images/Dark_Side_of_the_Moon.png",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "https://music.apple.com/us/album/the-dark-side-of-the-moon/1065973699",
+  "amazonMusicEmbed": "",
+  "sessionsHeadline": "They toured it first.\nThen they recorded it.",
+  "sessionsText": "At a band meeting at Nick Mason's house in late 1971, Roger Waters proposed an album about the pressures that drive people mad, with every lyric written by him. Pink Floyd took the unfinished suite on the road in January 1972 and kept reshaping it in front of audiences for months. The studio work at Abbey Road was squeezed between tours, with staff engineer Alan Parsons, who had worked on the Beatles' Abbey Road, at the desk. The shadow over all of it was Syd Barrett, the band's founder, who had left in 1968.",
+  "sessions": [
+    {
+      "date": "20 Jan–17 Feb",
+      "label": "1972 · On tour, Brighton to London",
+      "tracks": "The whole suite played live before a note was recorded, ending with a press preview at the Rainbow Theatre billed as A Piece for Assorted Lunatics"
+    },
+    {
+      "date": "31 May–Jun",
+      "label": "1972 · Abbey Road, Studio 3",
+      "tracks": "Us and Them first, Money a week later, then most of the backing tracks, including the piano and band parts of The Great Gig in the Sky"
+    },
+    {
+      "date": "Oct",
+      "label": "1972 · Abbey Road",
+      "tracks": "Short sessions between tour dates; Dick Parry adds the saxophone solos to Money and Us and Them"
+    },
+    {
+      "date": "18 Jan–9 Feb",
+      "label": "1973 · Abbey Road, Studios 2 and 3",
+      "tracks": "Clare Torry's vocal on The Great Gig in the Sky (21 Jan), then the final mix with Chris Thomas, signed off on 9 February"
+    }
+  ],
+  "lineupHeadline": "Four musicians.\nOne doorman.",
+  "musicians": [
+    {
+      "name": "David Gilmour",
+      "instrument": "Vocals, guitars, synthesiser",
+      "plays": "Lead vocals on Breathe, Time, Money and Us and Them; the guitar solos on Time and Money"
+    },
+    {
+      "name": "Roger Waters",
+      "instrument": "Bass, vocals, synthesiser, tape effects",
+      "plays": "Wrote all the lyrics; sings Brain Damage and Eclipse; built the cash-register loop for Money"
+    },
+    {
+      "name": "Richard Wright",
+      "instrument": "Keyboards, vocals, synthesiser",
+      "plays": "Wrote the music for The Great Gig in the Sky and Us and Them; shares the lead on Time"
+    },
+    {
+      "name": "Nick Mason",
+      "instrument": "Drums, percussion, tape effects",
+      "plays": "Assembled the sound collage of Speak to Me; the rototoms at the start of Time"
+    },
+    {
+      "name": "Clare Torry",
+      "instrument": "Vocals",
+      "plays": "The wordless lead on The Great Gig in the Sky, improvised in one Sunday session"
+    },
+    {
+      "name": "Dick Parry",
+      "instrument": "Saxophone",
+      "plays": "The solos on Money and Us and Them; an old friend of the band from Cambridge"
+    },
+    {
+      "name": "Doris Troy, Lesley Duncan, Liza Strike, Barry St. John",
+      "instrument": "Backing vocals",
+      "plays": "The gospel-style choir on Time, Us and Them, Brain Damage and Eclipse"
+    },
+    {
+      "name": "Alan Parsons",
+      "instrument": "Engineer",
+      "plays": "Recorded the album and the clocks on Time; brought in Clare Torry"
+    },
+    {
+      "name": "Chris Thomas",
+      "instrument": "Mix supervisor",
+      "plays": "Brought in as a fresh pair of ears for the final mix"
+    },
+    {
+      "name": "Gerry O'Driscoll",
+      "instrument": "Spoken word",
+      "plays": "Abbey Road's Irish doorman, who has the last word on the album"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "Speak to Me",
+      "time": "1:05",
+      "recorded": "1972–73",
+      "note": "A heartbeat, then a preview of the whole album: ticking clocks, a cash register, laughter, a helicopter and a scream, all rising into the first chord. Nick Mason put it together from tape.",
+      "instrumental": true,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Breathe (In the Air)",
+      "time": "2:49",
+      "recorded": "1972",
+      "note": "Gilmour sings over slow, open chords and a lap steel guitar. Waters's lyric is a warning to someone just starting out: you can work hard all your life and still miss what matters.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "On the Run",
+      "time": "3:45",
+      "recorded": "1972",
+      "note": "A synthesiser sequence racing at high speed, with footsteps, airport announcements and a plane crash on top. On stage it had been a guitar jam; in the studio it became an anxiety attack about travel.",
+      "instrumental": true,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Time",
+      "time": "6:53",
+      "recorded": "1972–73",
+      "note": "It opens with a room full of clocks that Alan Parsons had recorded in an antique shop, followed by Mason's rototoms. Gilmour and Wright share the vocals on a song about realising, too late, that life has already started. It ends with a short return to Breathe.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "The Great Gig in the Sky",
+      "time": "4:47",
+      "recorded": "25 Jun 1972 · 21 Jan 1973",
+      "note": "Wright's piano piece about death had no words. Clare Torry was told to think about dying and simply sing; she improvised over a few takes, left convinced it would never be used, and was paid £30.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Money",
+      "time": "6:22",
+      "recorded": "Jun 1972",
+      "note": "Coins and a cash register, cut by hand into a loop that turns in 7/4 time. The band switch to a steadier 4/4 for Gilmour's solo, then return. It became their first hit in America.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Us and Them",
+      "time": "7:49",
+      "recorded": "31 May 1972",
+      "note": "The first song recorded for the album and the longest on it. Wright wrote the music in 1969 for the film Zabriskie Point, but the director turned it down. Listen for Dick Parry's saxophone and the voices drifting between the speakers.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Any Colour You Like",
+      "time": "3:26",
+      "recorded": "1972",
+      "note": "A loose instrumental in which synthesiser and guitar trade phrases over the band, the closest the album comes to the long jams of earlier Pink Floyd.",
+      "instrumental": true,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Brain Damage",
+      "time": "3:46",
+      "recorded": "1972–73",
+      "note": "Waters sings lead for the first time on the album, in a song once called Lunatic. It is widely read as being about Syd Barrett, and the manic laughter belongs to the road manager Peter Watts.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Eclipse",
+      "time": "2:12",
+      "recorded": "1972–73",
+      "note": "One long list of everything a person sees, touches and loves, building over the choir to a single final line. Then the heartbeat returns, and the doorman Gerry O'Driscoll explains that the moon has no dark side, because it is all dark.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Meanwhile…",
+  "world": [
+    {
+      "when": "27 January",
+      "what": "The Paris Peace Accords are signed, ending direct American involvement in the Vietnam War."
+    },
+    {
+      "when": "14 May",
+      "what": "NASA launches Skylab, the first American space station."
+    },
+    {
+      "when": "11 September",
+      "what": "A military coup in Chile overthrows President Salvador Allende, who dies in the presidential palace."
+    },
+    {
+      "when": "2 December",
+      "what": "The oil crisis brings Italy's first car-free Sunday: city streets fill with walkers, cyclists and even horse-drawn carts."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "Innervisions",
+      "artist": "Stevie Wonder"
+    },
+    {
+      "title": "Houses of the Holy",
+      "artist": "Led Zeppelin"
+    },
+    {
+      "title": "Catch a Fire",
+      "artist": "The Wailers"
+    },
+    {
+      "title": "Tubular Bells",
+      "artist": "Mike Oldfield"
+    }
+  ],
+  "release": [
+    {
+      "label": "Released",
+      "value": "1 March 1973 (US) · 16 March 1973 (UK)"
+    },
+    {
+      "label": "Label",
+      "value": "Harvest (UK) · Capitol (US)"
+    },
+    {
+      "label": "Catalogue",
+      "value": "SHVL 804 (UK) · SMAS-11163 (US)"
+    },
+    {
+      "label": "Producer",
+      "value": "Pink Floyd"
+    },
+    {
+      "label": "Engineer",
+      "value": "Alan Parsons, with Chris Thomas supervising the mix"
+    },
+    {
+      "label": "Studio",
+      "value": "EMI Studios, Abbey Road (London)"
+    },
+    {
+      "label": "Singles",
+      "value": "Money (7 May 1973) · Us and Them / Time (4 February 1974)"
+    },
+    {
+      "label": "Chart peak",
+      "value": "US 1 · UK 2"
+    }
+  ],
+  "trivia": [
+    "The prism on the cover came from a 1960s physics textbook found by Storm Thorgerson of Hipgnosis, after Richard Wright asked for something simple and bold. The rainbow has only six colours: indigo is missing.",
+    "The album was briefly called Eclipse, because the band Medicine Head had just released a record called Dark Side of the Moon. When that one sold poorly, Pink Floyd took the title back.",
+    "Clare Torry sued in 2004 for a share of the songwriting on The Great Gig in the Sky. The case was settled, and later pressings credit her alongside Richard Wright.",
+    "Waters held flash-card interviews with anyone around Abbey Road, asking questions about violence, madness and death. Paul and Linda McCartney, recording there with Wings, took part, but their answers were never used.",
+    "In December 2026 the album became the first ever to spend 1,000 weeks on the Billboard 200, more than nineteen years in total, despite being kept off the chart for two decades by a rule on older albums."
+  ],
+  "quiz": [
+    {
+      "question": "Who sings on The Great Gig in the Sky?",
+      "options": [
+        "Doris Troy",
+        "Clare Torry",
+        "Lesley Duncan",
+        "Liza Strike"
+      ],
+      "answer": 2,
+      "explanation": "Session singer Clare Torry improvised it on 21 January 1973, for a fee of £30."
+    },
+    {
+      "question": "In what time signature does the main part of Money run?",
+      "options": [
+        "5/4",
+        "7/4",
+        "6/8",
+        "9/8"
+      ],
+      "answer": 2,
+      "explanation": "The cash-register loop and the band run in 7/4, switching to 4/4 for the guitar solo."
+    },
+    {
+      "question": "Where did the prism design on the cover come from?",
+      "options": [
+        "A physics textbook",
+        "Pink Floyd's stage light show",
+        "A science museum poster",
+        "A painting by Richard Wright"
+      ],
+      "answer": 1,
+      "explanation": "Storm Thorgerson found it in a 1960s physics textbook."
+    },
+    {
+      "question": "Who speaks the last words on the album?",
+      "options": [
+        "Roger Waters",
+        "Paul McCartney",
+        "The Abbey Road doorman",
+        "Alan Parsons"
+      ],
+      "answer": 3,
+      "explanation": "Gerry O'Driscoll, the studio's Irish doorman, closes the album over the fading heartbeat."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Picked for this album.",
+  "shop": [
+    {
+      "title": "Own the record",
+      "subtitle": "The album itself, in the format you play.",
+      "items": [
+        {
+          "kind": "Vinyl LP",
+          "name": "The Dark Side of the Moon (50th Anniversary Remaster, 180g)",
+          "note": "The 2023 remaster from the original analogue tapes, on heavyweight vinyl.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Pink+Floyd+Dark+Side+of+the+Moon+50th+anniversary+vinyl&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "CD",
+          "name": "The Dark Side of the Moon (50th Anniversary Remaster)",
+          "note": "The same 2023 remaster, on CD.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Pink+Floyd+Dark+Side+of+the+Moon+50th+anniversary+remaster+CD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Box set",
+          "name": "The Dark Side of the Moon (50th Anniversary Box Set)",
+          "note": "The remaster on CD and vinyl, surround and Dolby Atmos mixes, Live at Wembley 1974 and a photo book.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Pink+Floyd+Dark+Side+of+the+Moon+50th+anniversary+box+set&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Live album",
+          "name": "The Dark Side of the Moon – Live at Wembley 1974",
+          "note": "The whole album played live in November 1974, released on its own in 2023.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Pink+Floyd+Dark+Side+of+the+Moon+Live+at+Wembley+1974&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Go deeper",
+      "subtitle": "For after the last track.",
+      "items": [
+        {
+          "kind": "Book",
+          "name": "Inside Out: A Personal History of Pink Floyd",
+          "note": "Nick Mason's history of the band, the only member who played on every album.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Nick+Mason+Inside+Out+Personal+History+of+Pink+Floyd&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "The Dark Side of the Moon: The Making of the Pink Floyd Masterpiece",
+          "note": "John Harris's account of how the album was written and recorded.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=John+Harris+Dark+Side+of+the+Moon+Making+of+the+Pink+Floyd+Masterpiece&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Pink Floyd: The Dark Side of the Moon – The Official 50th Anniversary Book",
+          "note": "Photographs from the tours and the studio, with the band's own memories.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Pink+Floyd+Dark+Side+of+the+Moon+Official+50th+Anniversary+Book&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Film",
+          "name": "Classic Albums: The Making of The Dark Side of the Moon",
+          "note": "The 2003 documentary, with all four members and Alan Parsons at the mixing desk.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Classic+Albums+Pink+Floyd+Making+of+The+Dark+Side+of+the+Moon+DVD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "slug": "velvet-underground-nico",
+  "title": "The Velvet Underground & Nico",
+  "artist": "The Velvet Underground",
+  "year": 1967,
+  "label": "Verve",
+  "genre": "Art rock",
+  "length": "48:06",
+  "publishDate": "2026-12-20T00:00:00",
+  "accent": "#F0CF3A",
+  "tagline": "A New York band that Andy Warhol took under his wing records songs about drugs, desire and the city at dawn, with a German model singing three of them. It sold almost nothing in 1967, and changed the course of rock anyway.",
+  "cover": "/images/The_Velvet_Underground_and_Nico.jpg",
+  "introAudio": "",
+  "introLength": "",
+  "spotifyAlbumId": "",
+  "youtubePlaylistId": "",
+  "youtubeVideoId": "",
+  "appleMusicUrl": "",
+  "amazonMusicEmbed": "",
+  "sessionsHeadline": "Four days in a run-down studio.\nThen nobody wanted it.",
+  "sessionsText": "By early 1966 the Velvet Underground were the house band of Andy Warhol's Exploding Plastic Inevitable, a show of films, lights and noise. Warhol added Nico, a German model and actress, to the line-up. Most of the album was cut in four days at Scepter Studios in Manhattan, paid for by Warhol and Norman Dolph, a Columbia sales executive. Columbia turned the tapes down. Producer Tom Wilson signed the band to Verve, re-recorded three songs in Hollywood and, in November, added one last track that might get on the radio.",
+  "sessions": [
+    {
+      "date": "1965",
+      "label": "Ludlow Street, New York",
+      "tracks": "Home demos in the band's loft, including an early All Tomorrow's Parties (July)"
+    },
+    {
+      "date": "Mid-Apr",
+      "label": "1966 · Scepter Studios, Manhattan",
+      "tracks": "Four days, most of the album: Femme Fatale · Run Run Run · All Tomorrow's Parties · There She Goes Again · I'll Be Your Mirror · The Black Angel's Death Song · European Son. Dolph's acetate was cut on 25 April"
+    },
+    {
+      "date": "May",
+      "label": "1966 · TTG Studios, Hollywood",
+      "tracks": "Two days with Tom Wilson: new versions of I'm Waiting for the Man · Venus in Furs · Heroin"
+    },
+    {
+      "date": "Nov",
+      "label": "1966 · Mayfair Recording, Manhattan",
+      "tracks": "Sunday Morning, written and recorded as a possible single while the release was delayed"
+    }
+  ],
+  "lineupHeadline": "Four Velvets.\nOne Nico.",
+  "musicians": [
+    {
+      "name": "Lou Reed",
+      "instrument": "Vocals, lead guitar, ostrich guitar",
+      "plays": "Sings lead on eight songs; ostrich guitar, with every string tuned to the same note, on Venus in Furs and All Tomorrow's Parties"
+    },
+    {
+      "name": "John Cale",
+      "instrument": "Electric viola, bass, piano, celesta",
+      "plays": "The viola drone on Venus in Furs, Heroin and The Black Angel's Death Song; the pounding piano on I'm Waiting for the Man; celesta on Sunday Morning"
+    },
+    {
+      "name": "Sterling Morrison",
+      "instrument": "Guitar, bass, backing vocals",
+      "plays": "Rhythm guitar, and bass whenever Cale moves to viola"
+    },
+    {
+      "name": "Maureen Tucker",
+      "instrument": "Percussion",
+      "plays": "Plays standing up, with mallets and barely any cymbals: the heartbeat of every track"
+    },
+    {
+      "name": "Nico",
+      "instrument": "Vocals",
+      "plays": "Lead on Femme Fatale, All Tomorrow's Parties and I'll Be Your Mirror; backing vocals on Sunday Morning"
+    },
+    {
+      "name": "Andy Warhol",
+      "instrument": "Producer (credited), cover art",
+      "plays": "Paid for the first sessions, kept the label away and designed the banana"
+    },
+    {
+      "name": "Tom Wilson",
+      "instrument": "Producer",
+      "plays": "The Hollywood and Mayfair sessions; Reed called him the real producer. He had also produced Bob Dylan's Like a Rolling Stone"
+    },
+    {
+      "name": "Norman Dolph",
+      "instrument": "Engineer",
+      "plays": "Ran the Scepter sessions with John Licata and cut the April acetate"
+    }
+  ],
+  "tracks": [
+    {
+      "side": "A",
+      "title": "Sunday Morning",
+      "time": "2:53",
+      "recorded": "Nov 1966",
+      "note": "The last song recorded and the first one you hear, added as a possible single. Warhol suggested making it about paranoia. Cale plays the celesta, the music-box sound, and Nico, who was meant to sing it, ends up on backing vocals.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "I'm Waiting for the Man",
+      "time": "4:37",
+      "recorded": "May 1966",
+      "note": "A young man goes uptown to Harlem with 26 dollars to buy heroin, and waits. Reed tells it flatly, without a moral. Listen for Cale hammering the piano on one chord and Tucker's steady, driving beat.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Femme Fatale",
+      "time": "2:35",
+      "recorded": "Apr 1966",
+      "note": "Warhol asked Reed for a song about Edie Sedgwick, the star of his films. Nico sings it in her low, accented voice, with soft male harmonies behind her.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Venus in Furs",
+      "time": "5:07",
+      "recorded": "May 1966",
+      "note": "A near-literal reading of Leopold von Sacher-Masoch's 1870 novella of the same name. Cale's viola drones from start to finish, Reed's guitar is in ostrich tuning, and Tucker plays a slow beat like a procession.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "Run Run Run",
+      "time": "4:18",
+      "recorded": "Apr 1966",
+      "note": "A Times Square cast of characters running around after a fix. Reed's guitar solo throws out melody for feedback and scrapes, years before punk.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "A",
+      "title": "All Tomorrow's Parties",
+      "time": "5:55",
+      "recorded": "Apr 1966",
+      "note": "Often said to have been written at Warhol's request, but Reed had demoed it before meeting him, in July 1965. Cale's repeating piano cluster carries Nico's tale of a girl getting ready for one more party.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "Heroin",
+      "time": "7:05",
+      "recorded": "May 1966",
+      "note": "Seven minutes inside the drug, neither warning nor advert. The tempo rises and falls like the rush itself, and Cale's viola screeches. At one point Tucker stops drumming: in the din she could no longer hear the others.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "There She Goes Again",
+      "time": "2:30",
+      "recorded": "Apr 1966",
+      "note": "The most conventional song here, with a riff borrowed from Marvin Gaye's Hitch Hike, by way of the Rolling Stones' cover. Engineer Norman Dolph said it was the song missing from the April acetate.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "I'll Be Your Mirror",
+      "time": "2:16",
+      "recorded": "Apr 1966",
+      "note": "Reed's gentle song for Nico, built on something she had said to him. It was also the B-side of the band's first single, All Tomorrow's Parties.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "The Black Angel's Death Song",
+      "time": "3:10",
+      "recorded": "Apr 1966",
+      "note": "Strings of words picked for their sound, over Cale's screeching viola. When they played it at the Café Bizarre in Greenwich Village, the manager told them never to play it again. They opened the next set with it, and were fired.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    },
+    {
+      "side": "B",
+      "title": "European Son",
+      "time": "7:40",
+      "recorded": "Apr 1966",
+      "note": "Dedicated to the poet Delmore Schwartz, Reed's teacher at Syracuse, who disliked rock lyrics, so there are very few. After one short verse comes a crash of breaking metal and glass, then nearly seven minutes of controlled chaos. The only song credited to all four Velvets.",
+      "instrumental": false,
+      "lyricsUrl": "",
+      "ytStart": ""
+    }
+  ],
+  "worldHeadline": "Meanwhile…",
+  "world": [
+    {
+      "when": "15 January",
+      "what": "The Green Bay Packers beat the Kansas City Chiefs in Los Angeles in the first Super Bowl."
+    },
+    {
+      "when": "27 January",
+      "what": "A cabin fire during a launch rehearsal kills the three astronauts of Apollo 1 at Cape Kennedy."
+    },
+    {
+      "when": "9 October",
+      "what": "Che Guevara is executed by the Bolivian army in La Higuera, the day after his capture."
+    },
+    {
+      "when": "21 October",
+      "what": "Tens of thousands march on the Pentagon in Washington to protest against the Vietnam War."
+    }
+  ],
+  "alsoThisYear": [
+    {
+      "title": "Sgt. Pepper's Lonely Hearts Club Band",
+      "artist": "The Beatles"
+    },
+    {
+      "title": "Are You Experienced",
+      "artist": "The Jimi Hendrix Experience"
+    },
+    {
+      "title": "Forever Changes",
+      "artist": "Love"
+    },
+    {
+      "title": "The Piper at the Gates of Dawn",
+      "artist": "Pink Floyd"
+    }
+  ],
+  "release": [
+    {
+      "label": "Released",
+      "value": "March 1967 (often given as 12 March)"
+    },
+    {
+      "label": "Label",
+      "value": "Verve (MGM)"
+    },
+    {
+      "label": "Catalogue",
+      "value": "V-5008 (mono) · V6-5008 (stereo)"
+    },
+    {
+      "label": "Producers",
+      "value": "Andy Warhol (credited) · Tom Wilson (Sunday Morning, and the Hollywood sessions)"
+    },
+    {
+      "label": "Studios",
+      "value": "Scepter and Mayfair (New York) · TTG (Hollywood)"
+    },
+    {
+      "label": "Artwork",
+      "value": "Andy Warhol"
+    },
+    {
+      "label": "Singles",
+      "value": "All Tomorrow's Parties / I'll Be Your Mirror (July 1966) · Sunday Morning / Femme Fatale (December 1966)"
+    },
+    {
+      "label": "Chart peak",
+      "value": "US 171 · UK 43 (in 2013, after Lou Reed's death)"
+    },
+    {
+      "label": "Honours",
+      "value": "National Recording Registry (2006) · Grammy Hall of Fame (2008)"
+    }
+  ],
+  "trivia": [
+    "Early sleeves came with a peelable banana sticker and the words Peel slowly and see. Underneath was a pink banana. The covers needed a special machine, which helped delay the release.",
+    "The front cover shows the banana and Warhol's signature, but not the name of the band or the album.",
+    "In June 1967 MGM pulled the album from shops: actor Eric Emerson, whose image was projected behind the band in the back-cover photo, threatened to sue. Copies came back with a sticker over him, then with the photo retouched.",
+    "Brian Eno said in 1982 that the record sold about 30,000 copies in its first five years, and that everyone who bought one started a band.",
+    "In 2023 Billboard named the banana the greatest album cover of all time."
+  ],
+  "quiz": [
+    {
+      "question": "Who sings lead on Femme Fatale?",
+      "options": [
+        "Lou Reed",
+        "Nico",
+        "John Cale",
+        "Maureen Tucker"
+      ],
+      "answer": 2,
+      "explanation": "Nico sings it; Warhol had asked Reed for a song about Edie Sedgwick."
+    },
+    {
+      "question": "What did the words on the banana sticker say?",
+      "options": [
+        "Banana by Warhol",
+        "Eat me",
+        "Made at the Factory",
+        "Peel slowly and see"
+      ],
+      "answer": 4,
+      "explanation": "Peel it off and a pink banana appears underneath."
+    },
+    {
+      "question": "Which song was the last one recorded for the album?",
+      "options": [
+        "Sunday Morning",
+        "Heroin",
+        "European Son",
+        "Femme Fatale"
+      ],
+      "answer": 1,
+      "explanation": "Tom Wilson recorded it at Mayfair in November 1966 as a possible single, and it opens the album."
+    },
+    {
+      "question": "Why was the album pulled from shops in June 1967?",
+      "options": [
+        "Radio banned Heroin",
+        "The banana stickers kept falling off",
+        "A man in the back-cover photo threatened to sue",
+        "Warhol asked for more money"
+      ],
+      "answer": 3,
+      "explanation": "Actor Eric Emerson, projected behind the band, wanted to be paid for the use of his image."
+    }
+  ],
+  "cardQuote": "",
+  "shareCards": [],
+  "shopIntro": "Picked for this album.",
+  "shop": [
+    {
+      "title": "Own the record",
+      "subtitle": "The album itself, in the format you play.",
+      "items": [
+        {
+          "kind": "Vinyl LP",
+          "name": "The Velvet Underground & Nico (Vinylphyle Edition, 180g)",
+          "note": "The all-analogue 2025 pressing that launched Universal's audiophile Vinylphyle series.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Velvet+Underground+Nico+Vinylphyle&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Vinyl LP",
+          "name": "The Velvet Underground & Nico (LP)",
+          "note": "The standard vinyl reissue with Warhol's banana on the front.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Velvet+Underground+%26+Nico+vinyl+LP&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "2CD",
+          "name": "The Velvet Underground & Nico (45th Anniversary Deluxe Edition)",
+          "note": "Stereo and mono mixes side by side, plus single versions and alternate takes.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Velvet+Underground+Nico+45th+Anniversary+Deluxe+2CD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "6CD box",
+          "name": "The Velvet Underground & Nico (45th Anniversary Super Deluxe Edition)",
+          "note": "The full story: the Scepter acetate, Nico's Chelsea Girl and a live show from Columbus, Ohio, in November 1966.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Velvet+Underground+Nico+45th+Anniversary+Super+Deluxe+6CD&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    },
+    {
+      "title": "Go deeper",
+      "subtitle": "For after the last track.",
+      "items": [
+        {
+          "kind": "Book",
+          "name": "Up-Tight: The Velvet Underground Story",
+          "note": "Victor Bockris and Gerard Malanga's history of the band, told by people who were at the Factory.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Up-Tight+The+Velvet+Underground+Story+Bockris+Malanga&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "The Velvet Underground & Nico (33⅓)",
+          "note": "Joe Harvard's short book on how the album was made, song by song.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=33+1%2F3+Velvet+Underground+Nico+Joe+Harvard&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Book",
+          "name": "Lou Reed: The King of New York",
+          "note": "Will Hermes's 2023 biography, with the Velvet years at its heart.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Lou+Reed+The+King+of+New+York+Will+Hermes&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        },
+        {
+          "kind": "Film",
+          "name": "Nico, 1988",
+          "note": "Susanna Nicchiarelli's Italian film about Nico's last years on tour, long after the banana album.",
+          "price": "",
+          "retailer": "Amazon",
+          "url": "https://www.amazon.com/s?k=Nico+1988+Nicchiarelli&tag=albumofthew08-20",
+          "image": "",
+          "affiliate": true
+        }
+      ]
+    }
+  ]
+}

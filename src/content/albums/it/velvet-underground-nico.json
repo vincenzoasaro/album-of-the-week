@@ -9,7 +9,7 @@
   "publishDate": "2026-12-20T00:00:00",
   "accent": "#F0CF3A",
   "tagline": "Una band di New York presa sotto l'ala da Andy Warhol registra canzoni su droga, desiderio e la città all'alba, con una modella tedesca che ne canta tre. Nel 1967 non vendette quasi nulla, eppure cambiò la strada del rock.",
-  "cover": "/images/The_Velvet_Underground_and_Nico.jpg",
+  "cover": "/images/Velvet_Underground_and_Nico.jpg",
   "introAudio": "",
   "introLength": "",
   "spotifyAlbumId": "",
@@ -325,7 +325,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "Velvet & Nico Custom Card",
+      "image": "/images/velvet-underground-nico-card-it.png"
+    },
+    {
+      "label": "Sunday Morning Custom Card",
+      "image": "/images/velvet-underground-nico-sunday-morning-it.png"
+    }
+  ],
   "shopIntro": "Scelti per questo album.",
   "shop": [
     {

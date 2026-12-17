@@ -9,7 +9,7 @@
   "publishDate": "2026-12-20T00:00:00",
   "accent": "#F0CF3A",
   "tagline": "A New York band that Andy Warhol took under his wing records songs about drugs, desire and the city at dawn, with a German model singing three of them. It sold almost nothing in 1967, and changed the course of rock anyway.",
-  "cover": "/images/The_Velvet_Underground_and_Nico.jpg",
+  "cover": "/images/Velvet_Underground_and_Nico.jpg",
   "introAudio": "",
   "introLength": "",
   "spotifyAlbumId": "",
@@ -325,7 +325,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "Velvet & Nico Custom Card",
+      "image": "/images/velvet-underground-nico-card-en.png"
+    },
+    {
+      "label": "Sunday Morning Custom Card",
+      "image": "/images/velvet-underground-nico-sunday-morning-en.png"
+    }
+  ],
   "shopIntro": "Picked for this album.",
   "shop": [
     {

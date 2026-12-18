@@ -316,7 +316,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "Astral Weeks Custom Card",
+      "image": "/images/astral-weeks-card-en.png"
+    },
+    {
+      "label": "Cyprus Avenue Custom Card",
+      "image": "/images/astral-weeks-cyprus-avenue-card-en.png"
+    }
+  ],
   "shopIntro": "Picked for this album.",
   "shop": [
     {

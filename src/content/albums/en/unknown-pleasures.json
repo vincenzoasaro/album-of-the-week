@@ -9,7 +9,7 @@
   "publishDate": "2026-12-21T00:00:00+01:00",
   "accent": "#D8D3C4",
   "tagline": "Four young men from Salford and Macclesfield spend three weekends in a Stockport studio with a producer who hears space where they hear noise. Martin Hannett strips their live fury down to echoes and silence, and the band hate it. Nearly half a century later, it still sounds like the future.",
-  "cover": "/images/Joy_Division_-_Unknown_Pleasures.jpg",
+  "cover": "/images/0825646183906_0_0_536_0_75.jpg",
   "introAudio": "",
   "introLength": "",
   "spotifyAlbumId": "",
@@ -308,7 +308,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "Unknown Pleasures Custom Card",
+      "image": "/images/unknown-pleasures-card-en.png"
+    },
+    {
+      "label": "Shadowplay Custom Card",
+      "image": "/images/unknown-pleasures-shadowplay-card-en.png"
+    }
+  ],
   "shopIntro": "Picked for this album.",
   "shop": [
     {

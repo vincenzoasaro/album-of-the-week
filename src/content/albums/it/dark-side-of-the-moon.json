@@ -9,7 +9,7 @@
   "publishDate": "2026-12-21T00:00:00+01:00",
   "accent": "#9B6BD6",
   "tagline": "Quattro uomini sulla soglia dei trent'anni scrivono di ciò che logora le persone: il tempo, il denaro, i conflitti e la follia. Lo suonarono dal vivo per un anno prima di registrarlo, e nel dicembre 2026 è diventato il primo album a restare 1.000 settimane nella classifica americana.",
-  "cover": "/images/Dark_Side_of_the_Moon.png",
+  "cover": "/images/The_Dark_Side_of_the_Moon_cover.jpeg",
   "introAudio": "",
   "introLength": "",
   "spotifyAlbumId": "",
@@ -321,7 +321,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "The Dark Side of the Moon Custom Card",
+      "image": "/images/dark-side-card-it.png"
+    },
+    {
+      "label": "Time Custom Card",
+      "image": "/images/dark-side-time-card-it.png"
+    }
+  ],
   "shopIntro": "Scelti per questo album.",
   "shop": [
     {

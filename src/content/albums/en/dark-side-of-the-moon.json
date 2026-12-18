@@ -9,7 +9,7 @@
   "publishDate": "2026-12-21T00:00:00+01:00",
   "accent": "#9B6BD6",
   "tagline": "Four men in their late twenties write about the things that wear people down: time, money, conflict and madness. They played it on stage for a year before they recorded it, and in December 2026 it became the first album to spend 1,000 weeks on the American chart.",
-  "cover": "/images/Dark_Side_of_the_Moon.png",
+  "cover": "/images/The_Dark_Side_of_the_Moon_cover.jpeg",
   "introAudio": "",
   "introLength": "",
   "spotifyAlbumId": "",
@@ -321,7 +321,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "The Dark Side of the Moon Custom Card",
+      "image": "/images/dark-side-card-en.png"
+    },
+    {
+      "label": "Time Custom Card",
+      "image": "/images/dark-side-time-card-en.png"
+    }
+  ],
   "shopIntro": "Picked for this album.",
   "shop": [
     {

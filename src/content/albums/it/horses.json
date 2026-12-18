@@ -9,7 +9,7 @@
   "publishDate": "2026-12-21T00:00:00+01:00",
   "accent": "#CFC6B8",
   "tagline": "Una poetessa ventottenne del New Jersey entra nel vecchio studio di Jimi Hendrix con una band da garage e una pila di quaderni. Rifiuta gli archi, tiene testa al produttore e alla casa discografica, e fa un disco rock che suona come un reading di poesia che prende fuoco.",
-  "cover": "",
+  "cover": "/images/PattiSmithHorses.jpg",
   "introAudio": "",
   "introLength": "",
   "spotifyAlbumId": "",
@@ -297,7 +297,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "Horses Custom Card",
+      "image": "/images/horses-card-it.png"
+    },
+    {
+      "label": "Birdland Custom Card",
+      "image": "/images/horses-birdland-card-it.png"
+    }
+  ],
   "shopIntro": "Scelti per questo album.",
   "shop": [
     {

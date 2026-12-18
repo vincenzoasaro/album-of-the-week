@@ -9,7 +9,7 @@
   "publishDate": "2026-12-21T00:00:00+01:00",
   "accent": "#CFC6B8",
   "tagline": "A 28-year-old poet from New Jersey walks into Jimi Hendrix's old studio with a garage band and a stack of notebooks. She refuses strings, overrules her producer and her label, and makes a rock record that sounds like a poetry reading catching fire.",
-  "cover": "",
+  "cover": "/images/PattiSmithHorses.jpg",
   "introAudio": "",
   "introLength": "",
   "spotifyAlbumId": "",
@@ -297,7 +297,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "Horses Custom Card",
+      "image": "/images/horses-card-en.png"
+    },
+    {
+      "label": "Birdland Custom Card",
+      "image": "/images/horses-birdland-card-en.png"
+    }
+  ],
   "shopIntro": "Picked for this album.",
   "shop": [
     {

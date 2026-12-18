@@ -9,7 +9,7 @@
   "publishDate": "2026-12-21T00:00:00+01:00",
   "accent": "#5F8C8A",
   "tagline": "Motown's smoothest love-song singer stops singing about love. Grieving his duet partner and listening to his brother's stories from Vietnam, Marvin Gaye makes nine songs that run into each other like one long conversation about war, drugs, poverty and a planet in trouble.",
-  "cover": "/images/Marvin_Gaye_-_Whats_Going_On.jpg",
+  "cover": "/images/MarvinGayeWhat'sGoingOnalbumcover.jpg",
   "introAudio": "",
   "introLength": "",
   "spotifyAlbumId": "",
@@ -322,7 +322,16 @@
     }
   ],
   "cardQuote": "",
-  "shareCards": [],
+  "shareCards": [
+    {
+      "label": "What's Going On Custom Card",
+      "image": "/images/whats-going-on-card-en.png"
+    },
+    {
+      "label": "Mercy Mercy Me Custom Card",
+      "image": "/images/whats-going-on-mercy-card-en.png"
+    }
+  ],
   "shopIntro": "Picked for this album.",
   "shop": [
     {
